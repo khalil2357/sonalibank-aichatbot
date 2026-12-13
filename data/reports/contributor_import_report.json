@@ -1,0 +1,61 @@
+{
+  "run_at": "2026-12-13T16:59:46.877300+00:00",
+  "documents": [
+    {
+      "title": "Sonali Bank Branch Directory",
+      "id": "81a9977c-e38f-4865-ba5b-5345fbc6c0b6",
+      "new": false,
+      "records": 1233,
+      "raw": "data_66c76e20414c.json"
+    },
+    {
+      "title": "Sonali Bank ATM Directory",
+      "id": "d6576a2b-aaec-44e4-b7de-3d25e9c282e9",
+      "new": false,
+      "records": 238,
+      "raw": "atm-data_7f6046df878c.json",
+      "coordinates_nulled": 28,
+      "coordinates_nulled_codes": [
+        "SOnewA68",
+        "SOprA128",
+        "SONALI-191",
+        "BPO10",
+        "SOsadA105",
+        "SObisA110",
+        "SOmsA152",
+        "SOhsA157",
+        "SOmpA201",
+        "SOwgA254",
+        "SOblaA283",
+        "BPumoA15",
+        "BPmirA16",
+        "SOgaA139",
+        "SOnuA311",
+        "SOksA180",
+        "SOmmA133",
+        "SOroA292",
+        "SObrA218",
+        "Sonali246",
+        "SOscA123",
+        "SOupA226",
+        "SOsgA238",
+        "SOadA241",
+        "SOseA242",
+        "SOcnA259",
+        "SOfdA281",
+        "SOchA301"
+      ],
+      "unnamed_atms": 1
+    },
+    {
+      "title": "Deposit rules",
+      "id": "b37e8ae0-4f2e-42ac-98f6-feb42a8f0102",
+      "new": false,
+      "raw": "deposit-rules-and-regulations_880ec0584b47.json",
+      "chars": 8796
+    }
+  ],
+  "archived": [
+    "aaad9071-52ea-4ead-b0c9-b413c6ff5958"
+  ]
+}

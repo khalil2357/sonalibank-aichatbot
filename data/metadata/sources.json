@@ -1,0 +1,1380 @@
+{
+  "https://www.sonalibank.com.bd/": {
+    "url": "https://www.sonalibank.com.bd/",
+    "content_type": "html",
+    "title": "Sonali Bank PLC",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:49:24.854621+00:00",
+    "versions": [
+      {
+        "sha256": "abc3a50f84b950d5b6d14755e8248adb4342741bd9ca1a12da146874334c14a2",
+        "path": "raw/website/abc3a50f84b950d5b6d14755e8248adb4342741bd9ca1a12da146874334c14a2.html",
+        "collected_at": "2026-12-13T14:39:58.997168+00:00",
+        "publication_date": "2026-09-27",
+        "content_hash": "772876d00f04129c6a5d0de6782d1ca75d48764a0893b5aa63ff25ac43b38621"
+      },
+      {
+        "sha256": "63ffdf384ad13bb2a91e64e702a1a3b27131c3fa7f9e43e894d4a62f34494674",
+        "content_hash": "0538bd2862bc4d6268713fc41d8d0bd1431fe38b9cf8e2e2644e29e776cdd5db",
+        "path": "raw/website/63ffdf384ad13bb2a91e64e702a1a3b27131c3fa7f9e43e894d4a62f34494674.html",
+        "collected_at": "2026-12-13T14:49:24.854621+00:00",
+        "publication_date": "2026-09-27"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/loan-and-advances/personal-loan.php": {
+    "url": "https://www.sonalibank.com.bd/loan-and-advances/personal-loan.php",
+    "content_type": "html",
+    "title": "Personal Loan — Sonali Bank PLC",
+    "category_hint": "loan",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:42:28.979310+00:00",
+    "versions": [
+      {
+        "sha256": "ca417e0c38ff8fee5b41a54f9be81142979bcc732a24bde1847dc622dfe517b6",
+        "path": "raw/website/ca417e0c38ff8fee5b41a54f9be81142979bcc732a24bde1847dc622dfe517b6.html",
+        "collected_at": "2026-12-13T14:40:00.955163+00:00",
+        "publication_date": null,
+        "content_hash": "ed960e9de37370a6559b9ea58498a115435fb3638e69f04bfe42cf4208c0d3a1"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/loan-and-advances/nano-loan.php": {
+    "url": "https://www.sonalibank.com.bd/loan-and-advances/nano-loan.php",
+    "content_type": "html",
+    "title": "Digital Nano Loan — Sonali Bank PLC",
+    "category_hint": "loan",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:42:30.988462+00:00",
+    "versions": [
+      {
+        "sha256": "f208c05ef86f042e9ef49ed7d6de96084c77ccaec74066fdc9b90c7b745a655e",
+        "path": "raw/website/f208c05ef86f042e9ef49ed7d6de96084c77ccaec74066fdc9b90c7b745a655e.html",
+        "collected_at": "2026-12-13T14:40:03.011347+00:00",
+        "publication_date": null,
+        "content_hash": "8f17e749cda28e4c48e658fb1035e7a47b627f958ceded54571398a6504f529f"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/loan-and-advances/cmsme-loan.php": {
+    "url": "https://www.sonalibank.com.bd/loan-and-advances/cmsme-loan.php",
+    "content_type": "html",
+    "title": "Sonali Bank CMSME Loan Program | Cottage, Micro, Small & Medium Enterprise Finance",
+    "category_hint": "loan",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:42:32.990318+00:00",
+    "versions": [
+      {
+        "sha256": "e7394b4f23e4aa30f71f6df72ea206d329d87467f3160681fd10050bcb7e0a51",
+        "path": "raw/website/e7394b4f23e4aa30f71f6df72ea206d329d87467f3160681fd10050bcb7e0a51.html",
+        "collected_at": "2026-12-13T14:40:04.987544+00:00",
+        "publication_date": null,
+        "content_hash": "95caa27e38b1b5ffc9e2dd1817a787fc304a022842cf19278ec89c92453d9a9f"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/loan-and-advances/UDYOG-scheme.php": {
+    "url": "https://www.sonalibank.com.bd/loan-and-advances/UDYOG-scheme.php",
+    "content_type": "html",
+    "title": "UDYOG Scheme | Sonali Bank PLC",
+    "category_hint": "loan",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:40:07.093341+00:00",
+    "versions": [
+      {
+        "sha256": "6fdd0ddeff4a7fa8d7d304a403165322e337dbea2578c870f60c83e4a5082831",
+        "path": "raw/website/6fdd0ddeff4a7fa8d7d304a403165322e337dbea2578c870f60c83e4a5082831.html",
+        "collected_at": "2026-12-13T14:40:07.093341+00:00",
+        "publication_date": null,
+        "content_hash": "70c3bb2ebfde1102fc7911bf73168d40cbf259495a6ad383477c0ffd92dc814d"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/lending_interest_rate.php": {
+    "url": "https://www.sonalibank.com.bd/lending_interest_rate.php",
+    "content_type": "html",
+    "title": "Declared Lending Interest Rate, Sonali Bank PLC.",
+    "category_hint": "general",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:40:08.969234+00:00",
+    "versions": [
+      {
+        "sha256": "061d1b53481a8c450763e43b42b443db5dc2ea50136fa28bd769ace9d14d7de8",
+        "path": "raw/website/061d1b53481a8c450763e43b42b443db5dc2ea50136fa28bd769ace9d14d7de8.html",
+        "collected_at": "2026-12-13T14:40:08.969234+00:00",
+        "publication_date": null,
+        "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/intt_rates.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/intt_rates.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "general",
+    "etag": "\"7fae9b-6a2fe626-c7e2abf21151d730;;;\"",
+    "last_modified": "Mon, 15 Jun 2026 11:46:46 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:40:11.855444+00:00",
+    "versions": [
+      {
+        "sha256": "44c460cbaa625b7d168f5906fcd01ddc5405699f5063c8bf54adeb078888b712",
+        "path": "raw/pdf/44c460cbaa625b7d168f5906fcd01ddc5405699f5063c8bf54adeb078888b712.pdf",
+        "collected_at": "2026-12-13T14:40:11.855444+00:00",
+        "publication_date": null,
+        "content_hash": "44c460cbaa625b7d168f5906fcd01ddc5405699f5063c8bf54adeb078888b712"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/schedule-of-charges.php?v=1": {
+    "url": "https://www.sonalibank.com.bd/schedule-of-charges.php?v=1",
+    "content_type": "html",
+    "title": "Schedule of Charges - Sonali Bank PLC",
+    "category_hint": "policy",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:40:12.987558+00:00",
+    "versions": [
+      {
+        "sha256": "5ed91ceadad310a343460717826ebcb11cb1fe0cf271cea619fa39128d649316",
+        "path": "raw/website/5ed91ceadad310a343460717826ebcb11cb1fe0cf271cea619fa39128d649316.html",
+        "collected_at": "2026-12-13T14:40:12.987558+00:00",
+        "publication_date": null,
+        "content_hash": "3a23d7969988edcc9f61b412080e0bee7d4e4caf8b9a6b6563d779cc574fcc9a"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "policy",
+    "etag": "\"2758b3-6b05503d-b0f9eac4c3763402;;;\"",
+    "last_modified": "Tue, 24 Nov 2026 08:52:13 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:40:15.242395+00:00",
+    "versions": [
+      {
+        "sha256": "86a88209f7ab838ae01cd04134f6e48fea475f49989b24e197c80739f2874347",
+        "path": "raw/pdf/86a88209f7ab838ae01cd04134f6e48fea475f49989b24e197c80739f2874347.pdf",
+        "collected_at": "2026-12-13T14:40:15.242395+00:00",
+        "publication_date": null,
+        "content_hash": "86a88209f7ab838ae01cd04134f6e48fea475f49989b24e197c80739f2874347"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/Hajj_Scheme.php": {
+    "url": "https://www.sonalibank.com.bd/Hajj_Scheme.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "deposit",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:42:44.997661+00:00",
+    "versions": [
+      {
+        "sha256": "2bc089a87af8aa3673a94f289e458b5614dfda689aad2746b32a05dc2f70381b",
+        "path": "raw/website/2bc089a87af8aa3673a94f289e458b5614dfda689aad2746b32a05dc2f70381b.html",
+        "collected_at": "2026-12-13T14:40:16.991487+00:00",
+        "publication_date": null,
+        "content_hash": "ef5cf2db6b6439b897d7849e8b3f0f1b1a7819c56eb8c90c48ff5dcd0a17c587"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/card.php": {
+    "url": "https://www.sonalibank.com.bd/card.php",
+    "content_type": "html",
+    "title": "SBPLC Card Services",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:42:46.986192+00:00",
+    "versions": [
+      {
+        "sha256": "166ea3efe96b3c7eb945c68d6ea12d402f060d43e5670078b4a1f910c24bc7e5",
+        "path": "raw/website/166ea3efe96b3c7eb945c68d6ea12d402f060d43e5670078b4a1f910c24bc7e5.html",
+        "collected_at": "2026-12-13T14:40:19.339293+00:00",
+        "publication_date": null,
+        "content_hash": "f106a11cc15f503c216b532b974c680f3b31e2d5386646905465b3ed7f9ad1f4"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/atmservices.php": {
+    "url": "https://www.sonalibank.com.bd/atmservices.php",
+    "content_type": "html",
+    "title": "ATM Services | Sonali Bank PLC.",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:49:46.181059+00:00",
+    "versions": [
+      {
+        "sha256": "4a81d7940f40d0e67ff731f15b3ce9c31ac809f1ec95b1b10fd2b7903b16ef19",
+        "path": "raw/website/4a81d7940f40d0e67ff731f15b3ce9c31ac809f1ec95b1b10fd2b7903b16ef19.html",
+        "collected_at": "2026-12-13T14:40:21.509640+00:00",
+        "publication_date": null,
+        "content_hash": "779ce69e7504981351bdbb0cccd61ded5b796e9846904f980822afbbe6c8bc95"
+      },
+      {
+        "sha256": "4a81d7940f40d0e67ff731f15b3ce9c31ac809f1ec95b1b10fd2b7903b16ef19",
+        "content_hash": "c66d733fa1718ddeefa9332ea0bfdb10598a3473ba6db8819973b7aed3c626db",
+        "path": "raw/website/4a81d7940f40d0e67ff731f15b3ce9c31ac809f1ec95b1b10fd2b7903b16ef19.html",
+        "collected_at": "2026-12-13T14:49:46.181059+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/atm_location.php": {
+    "url": "https://www.sonalibank.com.bd/atm_location.php",
+    "content_type": "html",
+    "title": "ATM Location Sonali Bank PLC",
+    "category_hint": "atm",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:42:51.070102+00:00",
+    "versions": [
+      {
+        "sha256": "57660c9990a0cdb5af146ff2eb44a8324132057608ea8c0f5961dae73525c820",
+        "path": "raw/website/57660c9990a0cdb5af146ff2eb44a8324132057608ea8c0f5961dae73525c820.html",
+        "collected_at": "2026-12-13T14:40:23.162014+00:00",
+        "publication_date": null,
+        "content_hash": "17e1e88dde3ca1eaf54be8c3be399e92712ca799602003685117f99d1c9acfdb"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/inland_branch.php": {
+    "url": "https://www.sonalibank.com.bd/inland_branch.php",
+    "content_type": "html",
+    "title": "Branch List, Sonali Bank PLC.",
+    "category_hint": "branch",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:40:25.004552+00:00",
+    "versions": [
+      {
+        "sha256": "c0f5936bf233c1028372dfe9d396a3dec4039cd8172635f45cd69f2236aceb55",
+        "path": "raw/website/c0f5936bf233c1028372dfe9d396a3dec4039cd8172635f45cd69f2236aceb55.html",
+        "collected_at": "2026-12-13T14:40:25.004552+00:00",
+        "publication_date": null,
+        "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/branch_open_close_time.php": {
+    "url": "https://www.sonalibank.com.bd/branch_open_close_time.php",
+    "content_type": "html",
+    "title": "Branch Open/Close Information , Sonali Bank Limited",
+    "category_hint": "branch",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:49:52.250455+00:00",
+    "versions": [
+      {
+        "sha256": "53cc1477fc806be09a4c3d3649a7f8c279010d05616993acc54e5e705ad4c9f2",
+        "path": "raw/website/53cc1477fc806be09a4c3d3649a7f8c279010d05616993acc54e5e705ad4c9f2.html",
+        "collected_at": "2026-12-13T14:40:27.489165+00:00",
+        "publication_date": null,
+        "content_hash": "84f1b2b276ae2617f18f3c8a29a1d1287e5db707f429bc4e76881aa2f832374f"
+      },
+      {
+        "sha256": "53cc1477fc806be09a4c3d3649a7f8c279010d05616993acc54e5e705ad4c9f2",
+        "content_hash": "c404a29baa2f02dacd56580c31b0cd98c8da311d407aa46499f8054cd6723a38",
+        "path": "raw/website/53cc1477fc806be09a4c3d3649a7f8c279010d05616993acc54e5e705ad4c9f2.html",
+        "collected_at": "2026-12-13T14:49:52.250455+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/swift_branch.php": {
+    "url": "https://www.sonalibank.com.bd/swift_branch.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "branch",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:49:54.214982+00:00",
+    "versions": [
+      {
+        "sha256": "5f68b867e76033d624374ddee14451df380167ebb97c0c6252492a0a931c2d64",
+        "path": "raw/website/5f68b867e76033d624374ddee14451df380167ebb97c0c6252492a0a931c2d64.html",
+        "collected_at": "2026-12-13T14:40:29.420463+00:00",
+        "publication_date": null,
+        "content_hash": "669f62fee86cdda25d5b8ce948bfd812c6443ecba14f27d84237177745373462"
+      },
+      {
+        "sha256": "1b448c87cc0d0a470b6a8edb97905f3fd8691635f0314fb0633ad5479ce26d9a",
+        "content_hash": "07a364cab9a37102eebd6148c34abf0b2b93591dff084d55bd8a8d220dce8e4a",
+        "path": "raw/website/1b448c87cc0d0a470b6a8edb97905f3fd8691635f0314fb0633ad5479ce26d9a.html",
+        "collected_at": "2026-12-13T14:49:54.214982+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/SonaliMobileApps.php": {
+    "url": "https://www.sonalibank.com.bd/SonaliMobileApps.php",
+    "content_type": "html",
+    "title": "Mobile Apps of Sonali Bank PLC",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:49:56.641059+00:00",
+    "versions": [
+      {
+        "sha256": "33ba5c4cb448e0b0eb9b6b5c3dcc4ccccc6a9cd64e8085e931739820b202345d",
+        "path": "raw/website/33ba5c4cb448e0b0eb9b6b5c3dcc4ccccc6a9cd64e8085e931739820b202345d.html",
+        "collected_at": "2026-12-13T14:40:31.020612+00:00",
+        "publication_date": "2023-06-15",
+        "content_hash": "a7ad914007efce8a7352dac478472ad4116adf2d49140397a82d9b27828284a1"
+      },
+      {
+        "sha256": "33ba5c4cb448e0b0eb9b6b5c3dcc4ccccc6a9cd64e8085e931739820b202345d",
+        "content_hash": "de17c9c159d0f355652b763fe63506f4e823942c771e39021e914bea859737b6",
+        "path": "raw/website/33ba5c4cb448e0b0eb9b6b5c3dcc4ccccc6a9cd64e8085e931739820b202345d.html",
+        "collected_at": "2026-12-13T14:49:56.641059+00:00",
+        "publication_date": "2023-06-15"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/SonalieSheba.php": {
+    "url": "https://www.sonalibank.com.bd/SonalieSheba.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:49:58.512575+00:00",
+    "versions": [
+      {
+        "sha256": "55ee5dcad76ca79d5b1ab0ba160f44cfc314de889a0b5913a5d3e09a5baabe24",
+        "path": "raw/website/55ee5dcad76ca79d5b1ab0ba160f44cfc314de889a0b5913a5d3e09a5baabe24.html",
+        "collected_at": "2026-12-13T14:40:33.367722+00:00",
+        "publication_date": null,
+        "content_hash": "7b777f7f7db1d4fddc60366613eaa3d12181663392a5a9660fc4b818f511b4c9"
+      },
+      {
+        "sha256": "3c28463407be073e3fbc493df209f3928e3384b571dcba4a080ece41b94e1dcb",
+        "content_hash": "6d8be5374c3751496d57d70803166bbd5ce0c4af9842fbaa29d14e98e790a4a4",
+        "path": "raw/website/3c28463407be073e3fbc493df209f3928e3384b571dcba4a080ece41b94e1dcb.html",
+        "collected_at": "2026-12-13T14:49:58.512575+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/SonalieWallet.php": {
+    "url": "https://www.sonalibank.com.bd/SonalieWallet.php",
+    "content_type": "html",
+    "title": "Sonali eWallet",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:50:00.585191+00:00",
+    "versions": [
+      {
+        "sha256": "cf323c94768d20c530c2ea2e7eb6a6a832da1751b77e70dbfb7115e742752229",
+        "path": "raw/website/cf323c94768d20c530c2ea2e7eb6a6a832da1751b77e70dbfb7115e742752229.html",
+        "collected_at": "2026-12-13T14:40:35.570803+00:00",
+        "publication_date": null,
+        "content_hash": "fe9a7f44616aa67078dbd4255ed0598864f1a1fcffa63302632d49194ad9f102"
+      },
+      {
+        "sha256": "f3b6d4a3df5b2acebc8b1084fd4a6d72c7501ee23273f6c5bc35d78aca182a33",
+        "content_hash": "a072fe663200483d350ee1e6e8cba9a19dfa3b9e484754ce704de504987f0bba",
+        "path": "raw/website/f3b6d4a3df5b2acebc8b1084fd4a6d72c7501ee23273f6c5bc35d78aca182a33.html",
+        "collected_at": "2026-12-13T14:50:00.585191+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/sonali_corporate_ibanking.php": {
+    "url": "https://www.sonalibank.com.bd/sonali_corporate_ibanking.php",
+    "content_type": "html",
+    "title": "Sonali Corporate iBanking",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:04.973935+00:00",
+    "versions": [
+      {
+        "sha256": "a438b0ecc029fa1f4cebf5da16f80cb934735cd7c98347d685de2e0c478e6186",
+        "path": "raw/website/a438b0ecc029fa1f4cebf5da16f80cb934735cd7c98347d685de2e0c478e6186.html",
+        "collected_at": "2026-12-13T14:40:37.052204+00:00",
+        "publication_date": null,
+        "content_hash": "3ce35ac25d79a7f4cede331a7d81a861491b6fec46dba0b51f279289bfaab2aa"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/SonaliePaymentGateway.php": {
+    "url": "https://www.sonalibank.com.bd/SonaliePaymentGateway.php",
+    "content_type": "html",
+    "title": "সোনালী পেমেন্ট গেটওয়ে",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:06.996018+00:00",
+    "versions": [
+      {
+        "sha256": "4425424dc2ad46e774e783c7bfa423880f7ec55f205cebd83c61e35f558c2f71",
+        "path": "raw/website/4425424dc2ad46e774e783c7bfa423880f7ec55f205cebd83c61e35f558c2f71.html",
+        "collected_at": "2026-12-13T14:40:39.276906+00:00",
+        "publication_date": null,
+        "content_hash": "957e5ba21360fba2375f3ac24a20bf1b37e365e1c1d6af61d4684e7020bf26eb"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/sms-services.php": {
+    "url": "https://www.sonalibank.com.bd/sms-services.php",
+    "content_type": "html",
+    "title": "SONALI Bank PLC | SMS Banking",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:40:41.067183+00:00",
+    "versions": [
+      {
+        "sha256": "82d1055778330a81d4efb0df03cb33bbcadb44ee498bbf7794a565626594098e",
+        "path": "raw/website/82d1055778330a81d4efb0df03cb33bbcadb44ee498bbf7794a565626594098e.html",
+        "collected_at": "2026-12-13T14:40:41.067183+00:00",
+        "publication_date": null,
+        "content_hash": "857cd0ac5d3a202e3f80cd6cff15455ed7c7799489dfdf00f99cce872e0d8f01"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/locker.php": {
+    "url": "https://www.sonalibank.com.bd/locker.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:11.260712+00:00",
+    "versions": [
+      {
+        "sha256": "50d0adf393ea779b87c712becf94b1e94071216c9152a9ad579e05e8051761b0",
+        "path": "raw/website/50d0adf393ea779b87c712becf94b1e94071216c9152a9ad579e05e8051761b0.html",
+        "collected_at": "2026-12-13T14:40:43.072880+00:00",
+        "publication_date": null,
+        "content_hash": "c14c56e4762cee562438b7d1fd5b769340ac2020241a46bd9856bd5117787117"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/islami_banking.php": {
+    "url": "https://www.sonalibank.com.bd/islami_banking.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:12.991028+00:00",
+    "versions": [
+      {
+        "sha256": "a606c0135fa618da42073e3690cc84f11861e6b9b43a63971e9bf4f0c19fa11f",
+        "path": "raw/website/a606c0135fa618da42073e3690cc84f11861e6b9b43a63971e9bf4f0c19fa11f.html",
+        "collected_at": "2026-12-13T14:40:45.106887+00:00",
+        "publication_date": null,
+        "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/remittance/index.php": {
+    "url": "https://www.sonalibank.com.bd/remittance/index.php",
+    "content_type": "html",
+    "title": "Remittance Search",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:15.155032+00:00",
+    "versions": [
+      {
+        "sha256": "301afe9ffa0b5d05608193ff2a131472e1413ed148a2e643606a60d4ff2fa9ab",
+        "path": "raw/website/301afe9ffa0b5d05608193ff2a131472e1413ed148a2e643606a60d4ff2fa9ab.html",
+        "collected_at": "2026-12-13T14:40:47.060293+00:00",
+        "publication_date": null,
+        "content_hash": "cca98a6b364a6e4fae7d94e7692515ed7dd0db45d36bb1d3cfee1d3bf4aedd1e"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/rem_uk.php": {
+    "url": "https://www.sonalibank.com.bd/rem_uk.php",
+    "content_type": "html",
+    "title": "Sonali Bangladesh (UK) Ltd | Sonali Bank PLC",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:17.316779+00:00",
+    "versions": [
+      {
+        "sha256": "d80a25e4508f79508260cf6eda9ad0c49fe6cc1cebc2a1dc40ab3191aaef37ec",
+        "path": "raw/website/d80a25e4508f79508260cf6eda9ad0c49fe6cc1cebc2a1dc40ab3191aaef37ec.html",
+        "collected_at": "2026-12-13T14:40:49.411579+00:00",
+        "publication_date": "2026-08-11",
+        "content_hash": "72fa0420dad9cd4ca6071153de85978ca588f66e9d9d8b2c8a6be02d99d6ba24"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/rem_usa.php": {
+    "url": "https://www.sonalibank.com.bd/rem_usa.php",
+    "content_type": "html",
+    "title": "Sonali Exchange Co. Inc. USA | Sonali Bank PLC",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:19.113422+00:00",
+    "versions": [
+      {
+        "sha256": "0386fceaf23fb6c6d7b72163e4beafefb0d09fea8acc9b7e5d884a89e4de50da",
+        "path": "raw/website/0386fceaf23fb6c6d7b72163e4beafefb0d09fea8acc9b7e5d884a89e4de50da.html",
+        "collected_at": "2026-12-13T14:40:51.235249+00:00",
+        "publication_date": "2026-08-11",
+        "content_hash": "9cfc88649fdb4bd8fbe9bf4e89e6abd575d9440b0aed1dcc0ffcfbac08eab49d"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/list-of-exchange.php": {
+    "url": "https://www.sonalibank.com.bd/list-of-exchange.php",
+    "content_type": "html",
+    "title": "Sonali Bank PLC - Foreign Remittance Exchange Houses",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:21.127948+00:00",
+    "versions": [
+      {
+        "sha256": "470d25847c624ddde384af8a1bb583b687ab1a4ba91fa7d101df5ebeceaaebbd",
+        "path": "raw/website/470d25847c624ddde384af8a1bb583b687ab1a4ba91fa7d101df5ebeceaaebbd.html",
+        "collected_at": "2026-12-13T14:40:53.118351+00:00",
+        "publication_date": null,
+        "content_hash": "55efe90d6a4fa9c19c392ad3499e0c2f1177070fad9105e5c581136c5a7a9c9c"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/binimoy.php": {
+    "url": "https://www.sonalibank.com.bd/binimoy.php",
+    "content_type": "html",
+    "title": "Binimoy (a service of Sonali e-Wallet Mobile Apps)",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:23.009668+00:00",
+    "versions": [
+      {
+        "sha256": "77ed200347d5e40c115abe863327f1477bcb1a8a16b0219c8f720ae363607726",
+        "path": "raw/website/77ed200347d5e40c115abe863327f1477bcb1a8a16b0219c8f720ae363607726.html",
+        "collected_at": "2026-12-13T14:40:55.203469+00:00",
+        "publication_date": null,
+        "content_hash": "785e0e758c0971348920f5f27d8b749e1eff18b3fa2530b40cf0801977845139"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/unclaimedDeposit": {
+    "url": "https://www.sonalibank.com.bd/unclaimedDeposit",
+    "content_type": "html",
+    "title": "Unclaimed Deposit - Sonali Bank Limited",
+    "category_hint": "deposit",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:40:59.405782+00:00",
+    "versions": [
+      {
+        "sha256": "27c843031bcc89e918a89a5a45458282f927e3001e0988c6d9626f2f59d5f2e7",
+        "path": "raw/website/27c843031bcc89e918a89a5a45458282f927e3001e0988c6d9626f2f59d5f2e7.html",
+        "collected_at": "2026-12-13T14:40:59.405782+00:00",
+        "publication_date": null,
+        "content_hash": "e90cab5c4af592d9ec1867e9c4ddfd62614908f6a3186cb317bb3dda90161fb3"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/it_card_support.php": {
+    "url": "https://www.sonalibank.com.bd/it_card_support.php",
+    "content_type": "html",
+    "title": "IT & Card Related Support of Sonali Bank PLC",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:50:48.282869+00:00",
+    "versions": [
+      {
+        "sha256": "772bc4ffbae50e3ca04974a1be8069472c2528134f1117eb5c12fa0eeb6b8e17",
+        "path": "raw/website/772bc4ffbae50e3ca04974a1be8069472c2528134f1117eb5c12fa0eeb6b8e17.html",
+        "collected_at": "2026-12-13T14:41:01.882015+00:00",
+        "publication_date": "2025-07-22",
+        "content_hash": "5270c699aef0b63757caa964f39483714abf020ca48861e4ac185566e66be7c7"
+      },
+      {
+        "sha256": "772bc4ffbae50e3ca04974a1be8069472c2528134f1117eb5c12fa0eeb6b8e17",
+        "content_hash": "86253ca54a8d5fd01025490ae3ceb422cf718847e6455437eec2a48bd1c6c543",
+        "path": "raw/website/772bc4ffbae50e3ca04974a1be8069472c2528134f1117eb5c12fa0eeb6b8e17.html",
+        "collected_at": "2026-12-13T14:50:48.282869+00:00",
+        "publication_date": "2025-07-22"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/profile.php": {
+    "url": "https://www.sonalibank.com.bd/profile.php",
+    "content_type": "html",
+    "title": "Corporate Profile of Sonali Bank PLC",
+    "category_hint": "branch",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:53.383473+00:00",
+    "versions": [
+      {
+        "sha256": "80514a498be58ae762f9bc813d2f855d9f4ab99d9817b5c953fcf9b0db17f4b6",
+        "path": "raw/website/80514a498be58ae762f9bc813d2f855d9f4ab99d9817b5c953fcf9b0db17f4b6.html",
+        "collected_at": "2026-12-13T14:41:03.104435+00:00",
+        "publication_date": null,
+        "content_hash": "6a6652bfec7e77768868ffd6e13d1e1ab73b201cbf69e4c5f9125cafc71f2422"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/deposit-scheme/deposit-rd-accounts.php": {
+    "url": "https://www.sonalibank.com.bd/deposit-scheme/deposit-rd-accounts.php",
+    "content_type": "html",
+    "title": "Sonali Bank Deposit Accounts & Recurring Deposit Schemes | Savings, FDR, RD",
+    "category_hint": "deposit",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:29.987665+00:00",
+    "versions": [
+      {
+        "sha256": "542ea98d09223d569b5ad7db0e82c28b9bacad9db383868e2936b6e1a83a3576",
+        "path": "raw/website/542ea98d09223d569b5ad7db0e82c28b9bacad9db383868e2936b6e1a83a3576.html",
+        "collected_at": "2026-12-13T14:41:05.226985+00:00",
+        "publication_date": null,
+        "content_hash": "dd082098eb6da30f064777a4765f142364b86f4a21e46a3fd53e733f2caefa40"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php": {
+    "url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+    "content_type": "html",
+    "title": "Sonali Bank SME Loan | Small & Medium Enterprise Financing Bangladesh",
+    "category_hint": "loan",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:49.164515+00:00",
+    "versions": [
+      {
+        "sha256": "44f1a2c4a98206eb85aa7c31955da54d10a7cca832151c618766f3d59adbec29",
+        "path": "raw/website/44f1a2c4a98206eb85aa7c31955da54d10a7cca832151c618766f3d59adbec29.html",
+        "collected_at": "2026-12-13T14:41:07.242175+00:00",
+        "publication_date": null,
+        "content_hash": "d18145b9ded34a2d6fd7b1dd0c4a3afc2569eb5c8322d584b3fa85973ff5d4b2"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/int_finance.php": {
+    "url": "https://www.sonalibank.com.bd/int_finance.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "loan",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:41:09.641449+00:00",
+    "versions": [
+      {
+        "sha256": "0123e5bb28339e4216ee2ab50a9b78702f3ba2ec39d2b1bff6bd06abd452a8a9",
+        "path": "raw/website/0123e5bb28339e4216ee2ab50a9b78702f3ba2ec39d2b1bff6bd06abd452a8a9.html",
+        "collected_at": "2026-12-13T14:41:09.641449+00:00",
+        "publication_date": null,
+        "content_hash": "73b87c1eb6fa9b506cfd9541dadbe3c38096daf1922c158474e2a1902ccf633b"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/offshore_banking/index.php": {
+    "url": "https://www.sonalibank.com.bd/offshore_banking/index.php",
+    "content_type": "html",
+    "title": "Offshore Banking - Sonali Bank PLC",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:41:11.098337+00:00",
+    "versions": [
+      {
+        "sha256": "220c675eadc2762036eb877c9aaff9116631950dad8ee60c40a00a3ace17c29d",
+        "path": "raw/website/220c675eadc2762036eb877c9aaff9116631950dad8ee60c40a00a3ace17c29d.html",
+        "collected_at": "2026-12-13T14:41:11.098337+00:00",
+        "publication_date": null,
+        "content_hash": "3059e9ba24302c741fcdd316e0b594ba621620427e984551d2f13fc7361a8e54"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/ancillary.php": {
+    "url": "https://www.sonalibank.com.bd/ancillary.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:41:13.201837+00:00",
+    "versions": [
+      {
+        "sha256": "7868f3329d3db1a0b87041ea8f69cff3ac98447700757bed7f502815953b8458",
+        "path": "raw/website/7868f3329d3db1a0b87041ea8f69cff3ac98447700757bed7f502815953b8458.html",
+        "collected_at": "2026-12-13T14:41:13.201837+00:00",
+        "publication_date": null,
+        "content_hash": "548e2d025ec205851ff786830fd7188c414e1f4ef6ec8a3c969af98984eed31f"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/blaze.php": {
+    "url": "https://www.sonalibank.com.bd/blaze.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:51:00.520365+00:00",
+    "versions": [
+      {
+        "sha256": "f32da25a0a99f37a81c0e8b7f5e6bbe65df33585523b92dece050d014d15d560",
+        "path": "raw/website/f32da25a0a99f37a81c0e8b7f5e6bbe65df33585523b92dece050d014d15d560.html",
+        "collected_at": "2026-12-13T14:41:16.204147+00:00",
+        "publication_date": "2021-08-29",
+        "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "sha256": "4fca2dc64b2fc88547fcca4395263a582bdf9414da5aba17c49f145728071cf6",
+        "content_hash": "cb1039b815e71d53a11f0fd2001ed822fc9e2a5b1dfa126113104f5075b8f584",
+        "path": "raw/website/4fca2dc64b2fc88547fcca4395263a582bdf9414da5aba17c49f145728071cf6.html",
+        "collected_at": "2026-12-13T14:51:00.520365+00:00",
+        "publication_date": "2021-08-29"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/islami_banking_window_list.php": {
+    "url": "https://www.sonalibank.com.bd/islami_banking_window_list.php",
+    "content_type": "html",
+    "title": "SBPLC Islami Window List",
+    "category_hint": "service",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:51:02.613527+00:00",
+    "versions": [
+      {
+        "sha256": "2be3982b44718cf1d374c0eba19a7c00eb38a8734548325eb62196c0f3be8051",
+        "path": "raw/website/2be3982b44718cf1d374c0eba19a7c00eb38a8734548325eb62196c0f3be8051.html",
+        "collected_at": "2026-12-13T14:41:17.602933+00:00",
+        "publication_date": null,
+        "content_hash": "3e42b15511a1e49b84ccdae6f4494a8c87cbef7cf6ffddbffd4d2813c8917898"
+      },
+      {
+        "sha256": "0bddb4ed9264e300cbb9004c5814d0e50a1c5d9e6ba3d90ad68768d9e9e6f196",
+        "content_hash": "104da2f1d5e6292538c88599582b1755cceb0800c12438d2f5a3837c4c5c7a8d",
+        "path": "raw/website/0bddb4ed9264e300cbb9004c5814d0e50a1c5d9e6ba3d90ad68768d9e9e6f196.html",
+        "collected_at": "2026-12-13T14:51:02.613527+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/overseas_branch.php": {
+    "url": "https://www.sonalibank.com.bd/overseas_branch.php",
+    "content_type": "html",
+    "title": "Overseas Branches",
+    "category_hint": "branch",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:44:07.383978+00:00",
+    "versions": [
+      {
+        "sha256": "f959c159be5f884dc726974a32fbfd1a537f750edd9bd0923cac8ff7fc3c46d6",
+        "path": "raw/website/f959c159be5f884dc726974a32fbfd1a537f750edd9bd0923cac8ff7fc3c46d6.html",
+        "collected_at": "2026-12-13T14:41:19.174124+00:00",
+        "publication_date": "2022-08-16",
+        "content_hash": "d81eb9f2202da87ae4228ac27ca47d966a9a57de76db3cf0194f638130498195"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/ad_branch.php": {
+    "url": "https://www.sonalibank.com.bd/ad_branch.php",
+    "content_type": "html",
+    "title": "List of Authorised Dealer(AD) Branches",
+    "category_hint": "branch",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:44:09.104404+00:00",
+    "versions": [
+      {
+        "sha256": "72f44f281819e61e59aa84f8c958194671964d933adeecf1a257606babec8516",
+        "path": "raw/website/72f44f281819e61e59aa84f8c958194671964d933adeecf1a257606babec8516.html",
+        "collected_at": "2026-12-13T14:41:21.746846+00:00",
+        "publication_date": null,
+        "content_hash": "b7051643c23b0405c8f6c61703140fb7b15483b8955574b56ec739b7eee5abb1"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/treasury.php": {
+    "url": "https://www.sonalibank.com.bd/treasury.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "branch",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:44:11.343018+00:00",
+    "versions": [
+      {
+        "sha256": "b5a157141fb972e7d4cd9a4cf63325d29f99a9aa909d3905620ff51c1876ca14",
+        "path": "raw/website/b5a157141fb972e7d4cd9a4cf63325d29f99a9aa909d3905620ff51c1876ca14.html",
+        "collected_at": "2026-12-13T14:41:23.160754+00:00",
+        "publication_date": null,
+        "content_hash": "6b4fde8f871a0c750ad6fac87ba974da77fab7e7ebd9d89705f5e5543e0f4b74"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/foreign_exchange_tran/schedule_of_charges_foreign_2021.pdf?v1": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/foreign_exchange_tran/schedule_of_charges_foreign_2021.pdf?v1",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "policy",
+    "etag": "\"34837-69d532fc-24c415c947213da;;;\"",
+    "last_modified": "Tue, 07 Apr 2026 16:38:20 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:41:25.275971+00:00",
+    "versions": [
+      {
+        "sha256": "e0a14c93477afb77d109bf411b2cedcfc87b413afab9a788aba14ba7e028d009",
+        "path": "raw/pdf/e0a14c93477afb77d109bf411b2cedcfc87b413afab9a788aba14ba7e028d009.pdf",
+        "collected_at": "2026-12-13T14:41:25.275971+00:00",
+        "publication_date": null,
+        "content_hash": "e0a14c93477afb77d109bf411b2cedcfc87b413afab9a788aba14ba7e028d009"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/nis/nis.php": {
+    "url": "https://www.sonalibank.com.bd/nis/nis.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "policy",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:51:12.448055+00:00",
+    "versions": [
+      {
+        "sha256": "ab157bc62fb0662329d6f9ee01a5c8b18e6abf40dfec43da4913f490ee6ab567",
+        "path": "raw/website/ab157bc62fb0662329d6f9ee01a5c8b18e6abf40dfec43da4913f490ee6ab567.html",
+        "collected_at": "2026-12-13T14:41:27.246044+00:00",
+        "publication_date": "2026-04-15",
+        "content_hash": "15657f7cc2d7d8fc657dd86ab925219f9586b44e7f7025e7cba71703c042f36c"
+      },
+      {
+        "sha256": "ab157bc62fb0662329d6f9ee01a5c8b18e6abf40dfec43da4913f490ee6ab567",
+        "content_hash": "67a611fe97b9a9853c9323def3d262d7619fbae6f0a2b4bfdc90973b3513a07e",
+        "path": "raw/website/ab157bc62fb0662329d6f9ee01a5c8b18e6abf40dfec43da4913f490ee6ab567.html",
+        "collected_at": "2026-12-13T14:51:12.448055+00:00",
+        "publication_date": "2026-04-15"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/sonali-bank-isms-policy.php": {
+    "url": "https://www.sonalibank.com.bd/sonali-bank-isms-policy.php",
+    "content_type": "html",
+    "title": "Information Security Management System (ISMS) | Sonali Bank PLC",
+    "category_hint": "policy",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:44:19.400401+00:00",
+    "versions": [
+      {
+        "sha256": "961ba9b74bcc53e3ecd6c94697bcb5f8f8aa96c76f3501305a4b803ea20ab228",
+        "path": "raw/website/961ba9b74bcc53e3ecd6c94697bcb5f8f8aa96c76f3501305a4b803ea20ab228.html",
+        "collected_at": "2026-12-13T14:41:31.444413+00:00",
+        "publication_date": null,
+        "content_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-form.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-form.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "loan",
+    "etag": "\"4e3f5-6aafa763-9fe73e538323e58f;;;\"",
+    "last_modified": "Sun, 20 Sep 2026 09:29:07 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:41:33.199292+00:00",
+    "versions": [
+      {
+        "sha256": "e50ae1b5c70008a300356ec10cab328fd7f228c60af786454a382a117e6426ab",
+        "path": "raw/pdf/e50ae1b5c70008a300356ec10cab328fd7f228c60af786454a382a117e6426ab.pdf",
+        "collected_at": "2026-12-13T14:41:33.199292+00:00",
+        "publication_date": null,
+        "content_hash": "e50ae1b5c70008a300356ec10cab328fd7f228c60af786454a382a117e6426ab"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-circular.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-circular.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "loan",
+    "etag": "\"99ba2-6aafa763-72e957bc1202628;;;\"",
+    "last_modified": "Sun, 20 Sep 2026 09:29:07 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:41:35.131525+00:00",
+    "versions": [
+      {
+        "sha256": "36144126ae7d458bb1c4dec6913bb06cc25450ed6685485851c068cdf456237e",
+        "path": "raw/pdf/36144126ae7d458bb1c4dec6913bb06cc25450ed6685485851c068cdf456237e.pdf",
+        "collected_at": "2026-12-13T14:41:35.131525+00:00",
+        "publication_date": null,
+        "content_hash": "36144126ae7d458bb1c4dec6913bb06cc25450ed6685485851c068cdf456237e"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/swift_br_list/swift_br_list_2022.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/swift_br_list/swift_br_list_2022.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "branch",
+    "etag": "\"78548-67dd4d03-89b68b92a7a5be18;;;\"",
+    "last_modified": "Fri, 21 Mar 2025 11:26:59 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:41:39.226585+00:00",
+    "versions": [
+      {
+        "sha256": "0d9b8dcc95facb747022eee100a2e2a8021093e2fa56671aff0906b594e8cdcf",
+        "path": "raw/pdf/0d9b8dcc95facb747022eee100a2e2a8021093e2fa56671aff0906b594e8cdcf.pdf",
+        "collected_at": "2026-12-13T14:41:39.226585+00:00",
+        "publication_date": null,
+        "content_hash": "0d9b8dcc95facb747022eee100a2e2a8021093e2fa56671aff0906b594e8cdcf"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/forms/SMS-Registration-Form.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/forms/SMS-Registration-Form.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "service",
+    "etag": "\"9325a-67dd4d02-49a6e7edcbcd4a;;;\"",
+    "last_modified": "Fri, 21 Mar 2025 11:26:58 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:41:41.335993+00:00",
+    "versions": [
+      {
+        "sha256": "1e5ebb9bb8cbf9c2cd5dad2baa5ba5ce95664e143dd9addea341452bc955f19c",
+        "path": "raw/pdf/1e5ebb9bb8cbf9c2cd5dad2baa5ba5ce95664e143dd9addea341452bc955f19c.pdf",
+        "collected_at": "2026-12-13T14:41:41.335993+00:00",
+        "publication_date": null,
+        "content_hash": "1e5ebb9bb8cbf9c2cd5dad2baa5ba5ce95664e143dd9addea341452bc955f19c"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/Binimoy_User_Manual.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/Binimoy_User_Manual.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "service",
+    "etag": "\"be030-67dd4d13-13f19d6c792f3e5d;;;\"",
+    "last_modified": "Fri, 21 Mar 2025 11:27:15 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:41:43.304362+00:00",
+    "versions": [
+      {
+        "sha256": "0eecf62f191e782c6288627d498452880b239be2cdd8811d6e75b898cec2b0e4",
+        "path": "raw/pdf/0eecf62f191e782c6288627d498452880b239be2cdd8811d6e75b898cec2b0e4.pdf",
+        "collected_at": "2026-12-13T14:41:43.304362+00:00",
+        "publication_date": null,
+        "content_hash": "0eecf62f191e782c6288627d498452880b239be2cdd8811d6e75b898cec2b0e4"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/fc_ac.php": {
+    "url": "https://www.sonalibank.com.bd/fc_ac.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "deposit",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:31.028680+00:00",
+    "versions": [
+      {
+        "sha256": "de1d6a3fd6e823756acd1861216d81e211e6026449912cbabb704734a63750ea",
+        "path": "raw/website/de1d6a3fd6e823756acd1861216d81e211e6026449912cbabb704734a63750ea.html",
+        "collected_at": "2026-12-13T14:43:31.028680+00:00",
+        "publication_date": null,
+        "content_hash": "de59762ebbd7766c6d76b4a46dc23e04543df05a6655f7f8b0d8aaca862c3f3d"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/bond.php": {
+    "url": "https://www.sonalibank.com.bd/bond.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "branch",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:33.117422+00:00",
+    "versions": [
+      {
+        "sha256": "e0d1801070d0b344b5fad9882b9aa96170e673829abc005b23b809060b0f9c02",
+        "path": "raw/website/e0d1801070d0b344b5fad9882b9aa96170e673829abc005b23b809060b0f9c02.html",
+        "collected_at": "2026-12-13T14:43:33.117422+00:00",
+        "publication_date": null,
+        "content_hash": "3c0f0f542117d14c9e6646ffac1bfedfd735a832e5227c0ec2fa5b353969b8ce"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/rural.php": {
+    "url": "https://www.sonalibank.com.bd/rural.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "general",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:50:32.255261+00:00",
+    "versions": [
+      {
+        "sha256": "e2ba6d619e496a0a745aba6001081bae580266e1987d35def3c1fe185d16d7db",
+        "path": "raw/website/e2ba6d619e496a0a745aba6001081bae580266e1987d35def3c1fe185d16d7db.html",
+        "collected_at": "2026-12-13T14:43:36.055934+00:00",
+        "publication_date": "2021-08-29",
+        "content_hash": "d35b1cdfa724cca24ab5abae856f91ac25c1da69aeea6782ca17511802c79116"
+      },
+      {
+        "sha256": "f7b16d153e58140a21acfb8859504351a7a069d147777578a02c3573cc087afb",
+        "content_hash": "9d9684e6ca94382ce5b87078ef677c9a1e5861a50b13f65fb3f977f92f2d1b53",
+        "path": "raw/website/f7b16d153e58140a21acfb8859504351a7a069d147777578a02c3573cc087afb.html",
+        "collected_at": "2026-12-13T14:50:32.255261+00:00",
+        "publication_date": "2021-08-29"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/micro_credit.php": {
+    "url": "https://www.sonalibank.com.bd/micro_credit.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "loan",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:37.325880+00:00",
+    "versions": [
+      {
+        "sha256": "2033b1216381c66d20f12b758eada5964d12517676ec905ec709e9639eb9b84f",
+        "path": "raw/website/2033b1216381c66d20f12b758eada5964d12517676ec905ec709e9639eb9b84f.html",
+        "collected_at": "2026-12-13T14:43:37.325880+00:00",
+        "publication_date": null,
+        "content_hash": "533d6f2dc3cf39df80b4aa56c0cd65316ef873cde9e6fb5d12d00ccbe7552752"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/indus_finance.php": {
+    "url": "https://www.sonalibank.com.bd/indus_finance.php",
+    "content_type": "html",
+    "title": "Industrial Finance | Sonali Bank PLC",
+    "category_hint": "deposit",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:50:36.409861+00:00",
+    "versions": [
+      {
+        "sha256": "a81a13b4a4964c574c63bafebe9a9211e6b7565c3d9b4c96fe5a5f701ba6acc5",
+        "path": "raw/website/a81a13b4a4964c574c63bafebe9a9211e6b7565c3d9b4c96fe5a5f701ba6acc5.html",
+        "collected_at": "2026-12-13T14:43:39.051397+00:00",
+        "publication_date": null,
+        "content_hash": "ed1263858a155b28bc735add1d5e023d73417df4b920b914f93272a2b3ef38aa"
+      },
+      {
+        "sha256": "9fc46fabc8804903c975b581482dcee04d34ac659cf7c5ed08ea23d2cafc66cb",
+        "content_hash": "65c7b6208b5517894b9c1fa2ca07547a9bb73d952f620a950f2ee32cb463581e",
+        "path": "raw/website/9fc46fabc8804903c975b581482dcee04d34ac659cf7c5ed08ea23d2cafc66cb.html",
+        "collected_at": "2026-12-13T14:50:36.409861+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/security-investment-window.php": {
+    "url": "https://www.sonalibank.com.bd/security-investment-window.php",
+    "content_type": "html",
+    "title": null,
+    "category_hint": "branch",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:50:39.298658+00:00",
+    "versions": [
+      {
+        "sha256": "ccc6e53a3e42665fdf1bf917bc82391497e96a45b143b7d0dc0be1cd41f07ff5",
+        "path": "raw/website/ccc6e53a3e42665fdf1bf917bc82391497e96a45b143b7d0dc0be1cd41f07ff5.html",
+        "collected_at": "2026-12-13T14:43:42.067318+00:00",
+        "publication_date": "2025-01-02",
+        "content_hash": "99db5ade83d6081553cd8ebb872a9ca2778809bb6e850b0f1081e5a77172cada"
+      },
+      {
+        "sha256": "c4dab5f7d74a23bd674b0d719d4a55ee8eef53f72de600fb0018a57ce048779b",
+        "content_hash": "fb174b88fd23548b880d9079888f23a4a33d6e10c2192909b1ffb6f9974ce9ab",
+        "path": "raw/website/c4dab5f7d74a23bd674b0d719d4a55ee8eef53f72de600fb0018a57ce048779b.html",
+        "collected_at": "2026-12-13T14:50:39.298658+00:00",
+        "publication_date": "2025-01-02"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/complainsettlement.php": {
+    "url": "https://www.sonalibank.com.bd/complainsettlement.php",
+    "content_type": "html",
+    "title": "ব্যাংকের অভিযোগ নিষ্পত্তি সংক্রান্ত তথ্যাদি",
+    "category_hint": "general",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:50:40.569910+00:00",
+    "versions": [
+      {
+        "sha256": "159bd47e6ff8a2669dab09bc16374e6b7bbc5a868a4b5cc66d5d8f9d90e74833",
+        "path": "raw/website/159bd47e6ff8a2669dab09bc16374e6b7bbc5a868a4b5cc66d5d8f9d90e74833.html",
+        "collected_at": "2026-12-13T14:43:43.049435+00:00",
+        "publication_date": "2026-09-30",
+        "content_hash": "1eefe3406f299da45db6c925f57f181a6d6dbada08b8246f18bda26d3bba7dae"
+      },
+      {
+        "sha256": "159bd47e6ff8a2669dab09bc16374e6b7bbc5a868a4b5cc66d5d8f9d90e74833",
+        "content_hash": "69c313c24687400195b4faadcaf188b434e2dff0bb5e0b65fe3dc28ab1c61ee4",
+        "path": "raw/website/159bd47e6ff8a2669dab09bc16374e6b7bbc5a868a4b5cc66d5d8f9d90e74833.html",
+        "collected_at": "2026-12-13T14:50:40.569910+00:00",
+        "publication_date": "2026-09-30"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/aml-guidelines-on-ML-TF.php": {
+    "url": "https://www.sonalibank.com.bd/aml-guidelines-on-ML-TF.php",
+    "content_type": "html",
+    "title": "Risk Assessment & Management Guidelines on ML&TF",
+    "category_hint": "policy",
+    "etag": null,
+    "last_modified": null,
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:45.055929+00:00",
+    "versions": [
+      {
+        "sha256": "a8a4ac21f1830dae1adabe93ca6294f218c5faaff4d0be6a8908fc41d4869439",
+        "path": "raw/website/a8a4ac21f1830dae1adabe93ca6294f218c5faaff4d0be6a8908fc41d4869439.html",
+        "collected_at": "2026-12-13T14:43:45.055929+00:00",
+        "publication_date": null,
+        "content_hash": "43df48d7e456b0143588503b28e004ef960954de8c1db9f3362cb34c094ac720"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/Brochure_Letter_RDIRWSP_opt.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/Brochure_Letter_RDIRWSP_opt.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "general",
+    "etag": "\"849b0-681afe40-69903aff34141030;;;\"",
+    "last_modified": "Wed, 07 May 2025 06:31:28 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:47.111053+00:00",
+    "versions": [
+      {
+        "sha256": "66f03ee02ada83f847a5f42ef732860d302f2d1a326022fb81eda5ba8d519042",
+        "path": "raw/pdf/66f03ee02ada83f847a5f42ef732860d302f2d1a326022fb81eda5ba8d519042.pdf",
+        "collected_at": "2026-12-13T14:43:47.111053+00:00",
+        "publication_date": null,
+        "content_hash": "66f03ee02ada83f847a5f42ef732860d302f2d1a326022fb81eda5ba8d519042"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/Customer_service_Assessing_methodology.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/Customer_service_Assessing_methodology.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "service",
+    "etag": "\"e87bb-67dd4d1f-4686fb50b8d6ff69;;;\"",
+    "last_modified": "Fri, 21 Mar 2025 11:27:27 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:43:57.165050+00:00",
+    "versions": [
+      {
+        "sha256": "a766db2866b26ab50ce6b07ac1cb262ea26cb4cdfbf75e8ef2ae012b514efa98",
+        "path": "raw/pdf/a766db2866b26ab50ce6b07ac1cb262ea26cb4cdfbf75e8ef2ae012b514efa98.pdf",
+        "collected_at": "2026-12-13T14:43:57.165050+00:00",
+        "publication_date": null,
+        "content_hash": "a766db2866b26ab50ce6b07ac1cb262ea26cb4cdfbf75e8ef2ae012b514efa98"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/investment.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/investment.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "general",
+    "etag": "\"b8a6-67dd4d1f-ebabfbb1923a6aec;;;\"",
+    "last_modified": "Fri, 21 Mar 2025 11:27:27 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:44:37.261454+00:00",
+    "versions": [
+      {
+        "sha256": "79795635c6df4b0e0d7dd03a88ee5f0961398345c3d57283785ca2665da40aab",
+        "path": "raw/pdf/79795635c6df4b0e0d7dd03a88ee5f0961398345c3d57283785ca2665da40aab.pdf",
+        "collected_at": "2026-12-13T14:44:37.261454+00:00",
+        "publication_date": null,
+        "content_hash": "79795635c6df4b0e0d7dd03a88ee5f0961398345c3d57283785ca2665da40aab"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/aml-books/Risk-Assessment-Management-Guidelines-onMLTF-v5.pdf": {
+    "url": "https://www.sonalibank.com.bd/aml-books/Risk-Assessment-Management-Guidelines-onMLTF-v5.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "policy",
+    "etag": "\"83a07f-6a6af7a0-c620f90bd64533dd;;;\"",
+    "last_modified": "Thu, 30 Jul 2026 07:05:04 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:44:44.172522+00:00",
+    "versions": [
+      {
+        "sha256": "f24941ae482203261f5332d8cfeb468504d353b6e60947776301e33e8d878a45",
+        "path": "raw/pdf/f24941ae482203261f5332d8cfeb468504d353b6e60947776301e33e8d878a45.pdf",
+        "collected_at": "2026-12-13T14:44:44.172522+00:00",
+        "publication_date": null,
+        "content_hash": "f24941ae482203261f5332d8cfeb468504d353b6e60947776301e33e8d878a45"
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/locker-branch-list-sonali-bank.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/locker-branch-list-sonali-bank.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "branch",
+    "etag": "\"41a6e-67dd4d1f-4c81d45c564f4c65;;;\"",
+    "last_modified": "Fri, 21 Mar 2025 11:27:27 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:51:28.475822+00:00",
+    "versions": [
+      {
+        "sha256": "2a189622b3788ec1a6a64b7ced6e0a93e232816f9f7322205c0dee914e0c292b",
+        "content_hash": "2a189622b3788ec1a6a64b7ced6e0a93e232816f9f7322205c0dee914e0c292b",
+        "path": "raw/pdf/2a189622b3788ec1a6a64b7ced6e0a93e232816f9f7322205c0dee914e0c292b.pdf",
+        "collected_at": "2026-12-13T14:51:28.475822+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/islami_banking/islami_banking_overview.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/islami_banking/islami_banking_overview.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "service",
+    "etag": "\"24204f-67dd4d01-1e72f93ec2f5e6dd;;;\"",
+    "last_modified": "Fri, 21 Mar 2025 11:26:57 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:51:32.304566+00:00",
+    "versions": [
+      {
+        "sha256": "32d951e3dac61e3c2a03f3df7299ef7914bdaecf02a4d7825c417d4c58fbc1de",
+        "content_hash": "32d951e3dac61e3c2a03f3df7299ef7914bdaecf02a4d7825c417d4c58fbc1de",
+        "path": "raw/pdf/32d951e3dac61e3c2a03f3df7299ef7914bdaecf02a4d7825c417d4c58fbc1de.pdf",
+        "collected_at": "2026-12-13T14:51:32.304566+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/rural_credit_2021.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/rural_credit_2021.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "loan",
+    "etag": "\"1bd196-67dd4d02-f57ed9f4720ce910;;;\"",
+    "last_modified": "Fri, 21 Mar 2025 11:26:58 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:51:40.608500+00:00",
+    "versions": [
+      {
+        "sha256": "3c4efd3d78c11d75e2307d3648fe6c671f40a9d582b4a04b43d3c0378a24eeaf",
+        "content_hash": "3c4efd3d78c11d75e2307d3648fe6c671f40a9d582b4a04b43d3c0378a24eeaf",
+        "path": "raw/pdf/3c4efd3d78c11d75e2307d3648fe6c671f40a9d582b4a04b43d3c0378a24eeaf.pdf",
+        "collected_at": "2026-12-13T14:51:40.608500+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/micro-credit.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/micro-credit.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "loan",
+    "etag": "\"1b60f-67dd4d0a-99b559c8f3f7ce24;;;\"",
+    "last_modified": "Fri, 21 Mar 2025 11:27:06 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:51:42.713851+00:00",
+    "versions": [
+      {
+        "sha256": "af0894fd991cf25c3092948be5a92c7da853a1e78ff28e6667023dc19c548e15",
+        "content_hash": "af0894fd991cf25c3092948be5a92c7da853a1e78ff28e6667023dc19c548e15",
+        "path": "raw/pdf/af0894fd991cf25c3092948be5a92c7da853a1e78ff28e6667023dc19c548e15.pdf",
+        "collected_at": "2026-12-13T14:51:42.713851+00:00",
+        "publication_date": null
+      }
+    ]
+  },
+  "https://www.sonalibank.com.bd/PDF_file/policy/ICT-policy-for-stakeholders.pdf": {
+    "url": "https://www.sonalibank.com.bd/PDF_file/policy/ICT-policy-for-stakeholders.pdf",
+    "content_type": "pdf",
+    "title": null,
+    "category_hint": "policy",
+    "etag": "\"5a8e8-69e74f4c-9b02edd2ee315ab2;;;\"",
+    "last_modified": "Tue, 21 Apr 2026 10:19:56 GMT",
+    "last_status": 200,
+    "last_checked": "2026-12-13T14:51:49.100804+00:00",
+    "versions": [
+      {
+        "sha256": "44b90e73b4fdac6c1b91976c22569abd9bf6eecda17ca46449ebddd7c400eb2c",
+        "content_hash": "44b90e73b4fdac6c1b91976c22569abd9bf6eecda17ca46449ebddd7c400eb2c",
+        "path": "raw/pdf/44b90e73b4fdac6c1b91976c22569abd9bf6eecda17ca46449ebddd7c400eb2c.pdf",
+        "collected_at": "2026-12-13T14:51:49.100804+00:00",
+        "publication_date": null
+      }
+    ]
+  }
+}

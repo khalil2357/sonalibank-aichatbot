@@ -1,0 +1,160 @@
+{
+  "generated_at": "2026-12-13T17:10:51.609254+00:00",
+  "schema_version": "1.0",
+  "record_count": 9,
+  "records": [
+    {
+      "id": "faq-bc3cc2e3-e183-4c9a-b2b7-27b3815964be",
+      "category": "faq",
+      "title": "What is Sonali Bank SME Loan?",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:07.242175+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "answer": "It is a business financing facility designed for small and medium enterprises in Bangladesh. The loan helps entrepreneurs start, operate, and expand commercial activities including trading, service, and manufacturing.",
+        "question": "What is Sonali Bank SME Loan?"
+      }
+    },
+    {
+      "id": "faq-2c1d0dd6-2814-4f6e-b1b4-7c77cb97edf0",
+      "category": "faq",
+      "title": "What is the minimum and maximum loan amount?",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:07.242175+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "answer": "The financing starts from BDT 50,000 and can go up to BDT 5 crore depending on business feasibility, financial capacity, and risk assessment.",
+        "question": "What is the minimum and maximum loan amount?"
+      }
+    },
+    {
+      "id": "faq-fbe15eb9-c163-4e19-8a31-79316eeeecd0",
+      "category": "faq",
+      "title": "Where can I apply for the loan?",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:07.242175+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "answer": "Applications are accepted at any Sonali Bank PLC branch across Bangladesh. Officers assist in documentation and processing.",
+        "question": "Where can I apply for the loan?"
+      }
+    },
+    {
+      "id": "faq-6eaf9f86-7a71-4ba7-8fe2-9c7eff46e9ef",
+      "category": "faq",
+      "title": "Who is eligible to apply?",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:07.242175+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "answer": "Any Bangladeshi entrepreneur operating a legal business entity such as proprietorship, partnership or private limited company may apply, subject to bank verification and credit rules.",
+        "question": "Who is eligible to apply?"
+      }
+    },
+    {
+      "id": "faq-8a13de59-36df-4944-ab63-1c6de292a0c1",
+      "category": "faq",
+      "title": "8.4.1 Why Reporting Unusual/Suspicious Transaction is Important?",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/aml-books/Risk-Assessment-Management-Guidelines-onMLTF-v5.pdf",
+      "source_type": "pdf",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:44:44.172522+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "answer": "Reporting unusual/suspicious transaction is important for the following reasons: 1. There is an obligation to report it under MLPA, 2012 and ATA-2009. 2. It helps bank to minimize its AML-CFT compliance risk. 3. It helps bank to retain its reputation at national and international level. 4. It protects the bank and bankers from the allegation of cooperating money launderers",
+        "question": "8.4.1 Why Reporting Unusual/Suspicious Transaction is Important?"
+      }
+    },
+    {
+      "id": "faq-d56a5ca0-b7d4-49c0-a622-7625d2a9114c",
+      "category": "faq",
+      "title": "Who Are Politically Exposed Persons (PEPs)?",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/aml-books/Risk-Assessment-Management-Guidelines-onMLTF-v5.pdf",
+      "source_type": "pdf",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:44:44.172522+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "answer": "Generally PEPs are following individuals (foreign and domestic individuals for foreign PEPs and domestic PEPs/IPs respectively) but not limited to:  Heads of state or government, ministers and deputy or state ministers;  Members of parliament or of similar legislative bodies;  Members of the governing bodies of political parties (generally only apply to the",
+        "question": "Who Are Politically Exposed Persons (PEPs)?"
+      }
+    },
+    {
+      "id": "faq-61ac1aa2-bb46-4abb-815d-0e7103ddc8d0",
+      "category": "faq",
+      "title": "e. How long the profession is running of the customer?",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/aml-books/Risk-Assessment-Management-Guidelines-onMLTF-v5.pdf",
+      "source_type": "pdf",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:44:44.172522+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "answer": "f. What the reasons behind to give up the previous business/job/profession etc. g. Size and volume of worth to be understood. h. In support of identity regarding the above relevant documents/paper to be taken. i. In case of all sorts of transactions TP (Transaction Profile) to be taken with a view to identifying suspicious transaction.",
+        "question": "e. How long the profession is running of the customer?"
+      }
+    },
+    {
+      "id": "faq-093226ed-00c9-4139-ad46-f0ea18f45d2c",
+      "category": "faq",
+      "title": "Is collateral required for SME loan?",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:07.242175+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "answer": "Small loans may be sanctioned without collateral within policy limits. Larger facilities require security depending on exposure, business type, and repayment capacity.",
+        "question": "Is collateral required for SME loan?"
+      }
+    },
+    {
+      "id": "faq-87d81cb8-ffdc-4a91-b2c0-fb60ba19b45b",
+      "category": "faq",
+      "title": "How long is the repayment period?",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:07.242175+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "answer": "Term loans may extend up to 5 years, while working capital facilities are typically issued for one year and renewable based on performance.",
+        "question": "How long is the repayment period?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "generated_at": "2026-12-13T17:10:51.609254+00:00",
+  "schema_version": "1.0",
+  "record_count": 8,
+  "records": [
+    {
+      "id": "loan-37fc8e8a-8d80-4a40-8df8-6ae7b197d3c3",
+      "category": "loan",
+      "title": "Personal Loan — Sonali Bank PLC",
+      "description": "Flexible personal loans for any legitimate purpose — competitive rates and simple processing with a personal guarantee.",
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/personal-loan.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:00.955163+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Flexible personal loans for any legitimate purpose — competitive rates and simple processing with a personal guarantee.",
+        "features": [
+          "Any Purpose Loan",
+          "Use funds for education, home improvement, medical needs, travel, or other lawful purposes.",
+          "Loan Range",
+          "From BDT 1 Lakh up to BDT 20 Lakh based on eligibility and scoring."
+        ],
+        "conditions": [
+          "Employees should generally have a minimum total service of",
+          "5 years (including PRL where applicable).",
+          "Holders of deposit schemes / FDRs / Bonds residing abroad may be eligible",
+          "up to 80% of face value by pledging instruments, subject to terms.",
+          "Applicants must meet the Bank's credit scoring threshold and must not have",
+          "classified or non-performing loans."
+        ],
+        "eligibility": [
+          "Permanent officers/employees working in the following organizations are eligible",
+          "(subject to bank policy and scoring):",
+          "Government institutions",
+          "Semi-government & autonomous institutions",
+          "State-owned banks and insurance companies"
+        ],
+        "key_figures": [
+          "BDT 1,00,000 — BDT 20,00,000",
+          "Tenure: 12 — 60 months • No collateral (personal guarantee required)",
+          "From BDT 1 Lakh up to BDT 20 Lakh based on eligibility and scoring.",
+          "Repayment tenure from 12 up to 60 months to match your cash flow.",
+          "5 years (including PRL where applicable).",
+          "up to 80% of face value by pledging instruments, subject to terms."
+        ],
+        "tenure_text": "Tenure: 12 — 60 months • No collateral (personal guarantee required)",
+        "product_name": "Personal Loan — Sonali Bank PLC",
+        "loan_amount_text": "BDT 1,00,000 — BDT 20,00,000",
+        "required_documents": [
+          "Borrower's Documents",
+          "Two recent passport-size photographs (photocopies).",
+          "Photocopy of National ID card.",
+          "e-TIN certificate.",
+          "Photocopy of office/employee ID card.",
+          "Latest month's salary certificate or salary sheet.",
+          "CPF / GPF balance statement (if applicable).",
+          "Latest 3-month bank statement.",
+          "Two leaves of bank cheque."
+        ]
+      }
+    },
+    {
+      "id": "loan-111a394b-cd66-4d07-890d-594faf7440d6",
+      "category": "loan",
+      "title": "Sonali Bank SME Loan | Small & Medium Enterprise Financing Bangladesh",
+      "description": "Financing support for small and medium enterprises across Bangladesh. Designed to support growth, employment and entrepreneurship.",
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:07.242175+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Financing support for small and medium enterprises across Bangladesh. Designed to support growth, employment and entrepreneurship.",
+        "features": null,
+        "conditions": null,
+        "eligibility": [
+          "Bangladeshi citizen aged 18 years or above",
+          "Defaulters or bankrupt persons are not eligible",
+          "Women entrepreneurs are especially encouraged"
+        ],
+        "key_figures": [
+          "From BDT 50,000 up to BDT 100 crore depending on business feasibility and capacity.",
+          "Collateral‑free facility up to BDT 5 lakh for men and BDT 25 lakh for women entrepreneurs.",
+          "Project loans up to 7 years. Working capital loans renewable yearly.",
+          "Bangladeshi citizen aged 18 years or above",
+          "Loan amount starts from BDT 50,000 and can go up to BDT 100 crore depending on project size, feasibility and business capacity.",
+          "Up to BDT 5 lakh collateral‑free for male entrepreneurs",
+          "Up to BDT 25 lakh collateral‑free for women entrepreneurs",
+          "Project or term loan: up to 7 years",
+          "Working capital or trading loan: 1 year renewable",
+          "The financing starts from BDT 50,000 and can go up to BDT 5 crore depending on business feasibility, financial capacity, and risk assessment.",
+          "Term loans may extend up to 5 years, while working capital facilities are typically issued for one year and renewable based on performance."
+        ],
+        "tenure_text": "Project loans up to 7 years. Working capital loans renewable yearly.",
+        "product_name": "Sonali Bank SME Loan | Small & Medium Enterprise Financing Bangladesh",
+        "loan_amount_text": "From BDT 50,000 up to BDT 100 crore depending on business feasibility and capacity.",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "loan-7c5cef92-6f64-4158-aff9-a60b6a4eea82",
+      "category": "loan",
+      "title": "int_finance.php",
+      "description": "Sonali Bank PLC expertise in International Banking has a record of in-house growth over more than half a century. Its pioneer role in handling foreign trade and foreign exchange transactions ever before independence of the country still remains unchallenged. With wide network of branches at home and also a large number of correspondent banks world-wide it is singularly handling the largest volume ",
+      "source_url": "https://www.sonalibank.com.bd/int_finance.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:09.641449+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Sonali Bank PLC expertise in International Banking has a record of in-house growth over more than half a century. Its pioneer role in handling foreign trade and foreign exchange transactions ever before independence of the country still remains unchallenged. With wide network of branches at home and also a large number of correspondent banks world-wide it is singularly handling the largest volume",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "tenure_text": null,
+        "product_name": "int_finance.php",
+        "loan_amount_text": null,
+        "required_documents": null
+      }
+    },
+    {
+      "id": "loan-3388e824-2d58-4a70-9f94-e6fce7de3f0c",
+      "category": "loan",
+      "title": "micro_credit.php",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/micro_credit.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:43:37.325880+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": null,
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "tenure_text": null,
+        "product_name": "micro_credit.php",
+        "loan_amount_text": null,
+        "required_documents": null
+      }
+    },
+    {
+      "id": "loan-1239b283-285e-4b38-8a2f-bcc0bb05fe9a",
+      "category": "loan",
+      "title": "Digital Nano Loan — Sonali Bank PLC",
+      "description": "Instant, paperless short-term loan tailored for individuals — competitive interest, no collateral.",
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/nano-loan.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:03.011347+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Instant, paperless short-term loan tailored for individuals — competitive interest, no collateral.",
+        "features": [
+          "Paperless & Any Purpose",
+          "Apply fully online through Sonali e-Wallet — use the fund for any legitimate purpose.",
+          "Flexible Amounts",
+          "Loan range from BDT 500 up to BDT 50,000."
+        ],
+        "conditions": null,
+        "eligibility": [
+          "Loan amount BDT 500 — BDT 50,000",
+          "Tenure up to 6 months • Paperless • Instant processing",
+          "Individuals engaged in the following professional categories (and meeting other conditions listed below) are eligible:",
+          "All persons whose salaries are deposited into an active Sonali Bank account"
+        ],
+        "key_figures": [
+          "Loan amount BDT 500 — BDT 50,000",
+          "Tenure up to 6 months • Paperless • Instant processing",
+          "Loan range from BDT 500 up to BDT 50,000.",
+          "Loan tenure available up to 6 months for quick repayment.",
+          "Customer must meet a minimum threshold of 50% on the bank’s prescribed loan scoring system (automated and final)."
+        ],
+        "tenure_text": "Tenure up to 6 months • Paperless • Instant processing",
+        "product_name": "Digital Nano Loan — Sonali Bank PLC",
+        "loan_amount_text": "Loan amount BDT 500 — BDT 50,000",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "loan-350501dd-7667-438b-92d7-6e84e27bdeb8",
+      "category": "loan",
+      "title": "Sonali Bank CMSME Loan Program | Cottage, Micro, Small & Medium Enterprise Finance",
+      "description": "অপ্রাতিষ্ঠানিক/প্রান্তিক, কটেজ, মাইক্রো, ক্ষুদ্র ও মাঝারি উদ্যোক্তাদের জন্য সহজ শর্তে ঋণ সহায়তা",
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/cmsme-loan.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:04.987544+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "অপ্রাতিষ্ঠানিক/প্রান্তিক, কটেজ, মাইক্রো, ক্ষুদ্র ও মাঝারি উদ্যোক্তাদের জন্য সহজ শর্তে ঋণ সহায়তা",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": [
+          "২০০৯ সাল থেকে সেপ্টেম্বর ২০২৫ পর্যন্ত CMSME খাতে মোট ঋণ বিতরণ: ২৫,৮০১.০৮ কোটি টাকা।",
+          "বর্তমান CMSME ঋণ স্থিতি: ১৬,২৫৪.৬৬ কোটি টাকা, যা ব্যাংকের মোট ঋণের ১৬.৫৩%।",
+          "বার্ষিক CMSME বাজেটের ১৫% নারী উদ্যোক্তাদের জন্য সংরক্ষিত।",
+          "নারী উদ্যোক্তা খাতে বিতরণকৃত ঋণের পরিমাণ: ১,০৫৯.৬৯ কোটি টাকা।",
+          "২০২৬ সালের জন্য নারী উদ্যোক্তাদের ঋণ বিতরণের লক্ষ্যমাত্রা: ১,৯১৫.০০ কোটি টাকা।",
+          "নারী উদ্যোক্তাদের জন্য সর্বোচ্চ ২৫ লক্ষ টাকা পর্যন্ত জামানতবিহীন ঋণ সুবিধা।",
+          "পুরুষ উদ্যোক্তাদের জন্য সর্বোচ্চ ৫ লক্ষ টাকা পর্যন্ত জামানতবিহীন ঋণ সুবিধা।",
+          "ম্যানুফ্যাকচারিং খাত: সর্বোচ্চ ১০০ কোটি টাকা।",
+          "সেবা খাত: সর্বোচ্চ ৭৫ কোটি টাকা।",
+          "ট্রেডিং খাত: সর্বোচ্চ ১০ কোটি টাকা।"
+        ],
+        "tenure_text": null,
+        "product_name": "Sonali Bank CMSME Loan Program | Cottage, Micro, Small & Medium Enterprise Finance",
+        "loan_amount_text": "২০০৯ সাল থেকে সেপ্টেম্বর ২০২৫ পর্যন্ত CMSME খাতে মোট ঋণ বিতরণ: ২৫,৮০১.০৮ কোটি টাকা।",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "loan-d39ab6f4-c603-445b-b441-e493e6bc13fc",
+      "category": "loan",
+      "title": "UDYOG Scheme | Sonali Bank PLC",
+      "description": "Access the official UDYOG application form and Bangladesh Bank",
+      "source_url": "https://www.sonalibank.com.bd/loan-and-advances/UDYOG-scheme.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:07.093341+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Access the official UDYOG application form and Bangladesh Bank",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "tenure_text": null,
+        "product_name": "UDYOG Scheme | Sonali Bank PLC",
+        "loan_amount_text": null,
+        "required_documents": null
+      }
+    },
+    {
+      "id": "loan-fd9fdd36-2c28-4f8d-8ade-4507c307c885",
+      "category": "loan",
+      "title": "micro-credit.pdf",
+      "description": "Micro Credit has already been accepted and recognized as an effective tool for",
+      "source_url": "https://www.sonalibank.com.bd/PDF_file/micro-credit.pdf",
+      "source_type": "pdf",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:51:42.713851+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 2,
+      "data": {
+        "summary": "Micro Credit has already been accepted and recognized as an effective tool for",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": [
+          "(CUMED) project without colleteral upto Tk. 5.00 lacs operating in 92 branches",
+          "provision of collateral free upto Tk. 25,000/- Poverty alliviation credit program",
+          "Micro credit Division provided loan amounting to Tk. 7221 .67 crore to beneficiaries",
+          "upto 31-12-2019. Present loan outstanding of which rk.1209.03 crore against the"
+        ],
+        "tenure_text": null,
+        "product_name": "micro-credit.pdf",
+        "loan_amount_text": "(CUMED) project without colleteral upto Tk. 5.00 lacs operating in 92 branches",
+        "required_documents": null
+      }
+    }
+  ]
+}

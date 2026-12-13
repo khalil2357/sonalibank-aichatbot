@@ -1,0 +1,11 @@
+# macOS / Apple Silicon: containers cannot use the Metal GPU, so Ollama runs natively on the host
+# (`brew install ollama && ollama serve`, then `ollama pull qwen3:8b && ollama pull bge-m3`).
+services:
+  ollama:
+    profiles: [disabled]
+  ollama-init:
+    profiles: [disabled]
+  backend:
+    environment:
+      OLLAMA_BASE_URL: http://host.docker.internal:11434
+    extra_hosts: ["host.docker.internal:host-gateway"]

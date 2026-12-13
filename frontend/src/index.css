@@ -1,0 +1,81 @@
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/noto-sans-bengali/400.css";
+@import "@fontsource/noto-sans-bengali/500.css";
+@import "@fontsource/noto-sans-bengali/600.css";
+@import "@fontsource/noto-sans-bengali/700.css";
+@import "tailwindcss";
+
+/* Sonali Bank AI Assistant theme: white and light neutrals, dark text, deep green primary, gold accent. */
+@theme {
+  --font-sans: "Inter", "Noto Sans Bengali", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --color-ink: #17181A;
+  --color-body: #333333;
+  --color-muted: #5F6368;
+  --color-line: #E6E7EC;
+  --color-field: #F3F4F7;
+  --color-field-focus: #ECEDF2;
+  --color-canvas: #FAFAFB;
+  --color-brand: #0F4C3A;
+  --color-brand-hover: #0A3A2C;
+  --color-brand-soft: #E8F1EE;
+  --color-gold: #B8860B;
+  --color-gold-soft: #FBF5E6;
+  --color-danger: #B42318;
+  --color-danger-soft: #FEF3F2;
+  --color-warn: #8A5A00;
+  --color-warn-soft: #FFF8E6;
+}
+
+html, body, #root { height: 100%; }
+body { @apply bg-white text-ink antialiased; font-family: var(--font-sans); }
+:lang(bn), .bn { font-family: "Noto Sans Bengali", "Inter", system-ui, sans-serif; line-height: 1.75; }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 2px; }
+@utility field { @apply w-full h-10 px-3 rounded-md bg-field text-ink text-[13px] outline-none transition-colors focus:bg-field-focus focus:ring-2 focus:ring-brand/30; }
+@utility label { @apply block text-[12px] font-medium text-body mb-1; }
+@utility btn { @apply inline-flex items-center justify-center gap-1.5 h-9 px-3.5 rounded-md text-[13px] font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer; }
+@utility btn-primary { @apply btn bg-brand text-white hover:bg-brand-hover; }
+@utility btn-ghost { @apply btn text-body hover:bg-field; }
+@utility btn-outline { @apply btn border border-line text-ink hover:bg-field; }
+@utility btn-danger { @apply btn bg-danger text-white hover:opacity-90; }
+@utility card { @apply bg-white border border-line rounded-lg; }
+@utility chip { @apply inline-flex items-center px-2 py-0.5 rounded text-[11px] font-semibold; }
+@keyframes blink { 0%, 80%, 100% { opacity: .25 } 40% { opacity: 1 } }
+.dot { animation: blink 1.2s infinite both; }
+.dot:nth-child(2) { animation-delay: .2s } .dot:nth-child(3) { animation-delay: .4s }
+@media (prefers-reduced-motion: reduce) { .dot { animation: none; opacity: .6 } * { transition: none !important } }
+
+/* chat popup: Apple-style spring entrance, quick exit, staggered content */
+@keyframes sbl-pop { from { opacity: 0; transform: translateY(24px) scale(.88); filter: blur(8px) } to { opacity: 1; transform: none; filter: none } }
+@keyframes sbl-pop-out { from { opacity: 1; transform: none; filter: none } to { opacity: 0; transform: translateY(16px) scale(.92); filter: blur(6px) } }
+@keyframes sbl-rise { from { opacity: 0; transform: translateY(10px) } to { opacity: 1; transform: none } }
+@keyframes sbl-fadein { from { opacity: 0 } to { opacity: 1 } }
+@keyframes sbl-spin-in { from { opacity: 0; transform: rotate(-90deg) scale(.6) } to { opacity: 1; transform: none } }
+@keyframes sbl-float { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-5px) } }
+.sbl-pop { animation: sbl-pop .55s cubic-bezier(.32,.72,0,1) both; transform-origin: bottom right; }
+.sbl-pop-out { animation: sbl-pop-out .28s cubic-bezier(.4,0,1,1) both; transform-origin: bottom right; pointer-events: none; }
+.sbl-pop .sbl-stagger { animation: sbl-rise .5s cubic-bezier(.32,.72,0,1) both; }
+.sbl-msg { animation: sbl-rise .4s cubic-bezier(.32,.72,0,1) both; }
+.sbl-fade { animation: sbl-fadein .4s ease both; }
+.sbl-icon { display: inline-flex; animation: sbl-spin-in .35s cubic-bezier(.32,.72,0,1) both; }
+.sbl-float { animation: sbl-float 3s ease-in-out infinite, sbl-fadein .4s ease both; }
+@media (prefers-reduced-motion: reduce) {
+  .sbl-pop, .sbl-pop-out, .sbl-pop .sbl-stagger, .sbl-msg, .sbl-fade, .sbl-icon, .sbl-float { animation: none }
+}
+
+/* public chat: no visible scrollbars anywhere (content still scrolls) */
+html:has(#sbl-chat-panel), #sbl-chat-panel, #sbl-chat-panel * { scrollbar-width: none; }
+html:has(#sbl-chat-panel)::-webkit-scrollbar, #sbl-chat-panel ::-webkit-scrollbar, #sbl-chat-panel::-webkit-scrollbar { display: none; }
+.sbl-note-in { animation: sbl-rise .6s cubic-bezier(.32,.72,0,1) .25s both; }
+
+/* progress line: shimmering text (Claude Code style) and steps that rise in */
+@keyframes sbl-shimmer { from { background-position: 200% 0 } to { background-position: -200% 0 } }
+.sbl-shimmer {
+  background: linear-gradient(90deg, #17181A 0%, #17181A 35%, #B8860B 50%, #17181A 65%, #17181A 100%);
+  background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: sbl-shimmer 2.2s linear infinite;
+}
+.sbl-step { animation: sbl-rise .45s cubic-bezier(.32,.72,0,1) both; }
+@media (prefers-reduced-motion: reduce) { .sbl-shimmer { animation: none; color: #17181A } .sbl-step { animation: none } }

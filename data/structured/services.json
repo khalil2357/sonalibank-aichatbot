@@ -1,0 +1,498 @@
+{
+  "generated_at": "2026-12-13T17:10:51.609254+00:00",
+  "schema_version": "1.0",
+  "record_count": 22,
+  "records": [
+    {
+      "id": "service-7e8bf0f3-35a1-4e8b-b9f8-7218f98cd6da",
+      "category": "service",
+      "title": "Remittance Search",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/remittance/index.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:47.060293+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": null,
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Remittance Search",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-2b562ab6-94dd-4270-86ba-328612a4f46d",
+      "category": "service",
+      "title": "Sonali Bangladesh (UK) Ltd | Sonali Bank PLC",
+      "description": "Based on a detailed strategic review of business and operating model and after careful consideration of the regulatory decision the board and shareholders of Sonali Bank UK Ltd. have recently approved a restructuring plan. As of 16th Aug 2022, Sonali Bank UK Limited has been renamed to Sonali Bangladesh UK Limited that will continue the flagship as Financial Institution (FI) and Trade Services & F",
+      "source_url": "https://www.sonalibank.com.bd/rem_uk.php",
+      "source_type": "website",
+      "publication_date": "2026-08-11",
+      "collection_timestamp": "2026-12-13T14:40:49.411579+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Based on a detailed strategic review of business and operating model and after careful consideration of the regulatory decision the board and shareholders of Sonali Bank UK Ltd. have recently approved a restructuring plan. As of 16th Aug 2022, Sonali Bank UK Limited has been renamed to Sonali Bangladesh UK Limited that will continue the flagship as Financial Institution (FI) and Trade Services & F",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Sonali Bangladesh (UK) Ltd | Sonali Bank PLC",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-01e93376-fa15-4552-bbd0-ea663a42b160",
+      "category": "service",
+      "title": "locker.php",
+      "description": "Secured Locker Service is provided in some branches of Sonali Bank Limited. Customers may avail this service and secure their valuables.",
+      "source_url": "https://www.sonalibank.com.bd/locker.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:43.072880+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Secured Locker Service is provided in some branches of Sonali Bank Limited. Customers may avail this service and secure their valuables.",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": [
+          "* Additional 15% VAT applicable along with charges"
+        ],
+        "product_name": "locker.php",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-6463d962-4622-4354-87b6-edf0df4eb2da",
+      "category": "service",
+      "title": "SONALI Bank PLC | SMS Banking",
+      "description": "Transaction Alert Service: By this service customer will get every Transactional Alert SMS instantly.",
+      "source_url": "https://www.sonalibank.com.bd/sms-services.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:41.067183+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Transaction Alert Service: By this service customer will get every Transactional Alert SMS instantly.",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": [
+          "Fees: Half yearly basis: BDT 50 + VAT.",
+          "Fees:Half yearly basis: BDT 50 + VAT."
+        ],
+        "product_name": "SONALI Bank PLC | SMS Banking",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-bc5f4f79-d662-4419-883a-5a91a714e01e",
+      "category": "service",
+      "title": "সোনালী পেমেন্ট গেটওয়ে",
+      "description": "সোনালী পেমেন্ট গেটওয়ে হলো সোনালী ব্যাংক দ্বারা পরিচালিত নিজস্ব পেমেন্ট গেটওয়ে যার মাধ্যমে বিভিন্ন সরকারি/বেসরকারি, স্বায়ত্তশাসিত প্রতিষ্ঠান, স্কুল, কলেজ, মাদ্রাসা, বিশ্ববিদ্যালয়ের বিবিধ ফি নিরাপদে ও দ্রুত সময়ের মধ্যে জমা দেওয়া যায়। সোনালী পেমেন্ট গেটওয়ে যেকোন ধরনের কার্ড, মোবাইল ব্যাংকিং, ইন্টারনেট ব্যাংকিং ইত্যাদি পেমেন্ট পদ্ধতিকে সাপোর্ট করে। এটি সাধারনত বিভিন্ন অনলাইন পেমেন্ট প্রক্রিয়া",
+      "source_url": "https://www.sonalibank.com.bd/SonaliePaymentGateway.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:39.276906+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "সোনালী পেমেন্ট গেটওয়ে হলো সোনালী ব্যাংক দ্বারা পরিচালিত নিজস্ব পেমেন্ট গেটওয়ে যার মাধ্যমে বিভিন্ন সরকারি/বেসরকারি, স্বায়ত্তশাসিত প্রতিষ্ঠান, স্কুল, কলেজ, মাদ্রাসা, বিশ্ববিদ্যালয়ের বিবিধ ফি নিরাপদে ও দ্রুত সময়ের মধ্যে জমা দেওয়া যায়। সোনালী পেমেন্ট গেটওয়ে যেকোন ধরনের কার্ড, মোবাইল ব্যাংকিং, ইন্টারনেট ব্যাংকিং ইত্যাদি পেমেন্ট পদ্ধতিকে সাপোর্ট করে। এটি সাধারনত বিভিন্ন অনলাইন পেমেন্ট প্রক্রিয়া",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "সোনালী পেমেন্ট গেটওয়ে",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-c2cfe0d4-2ee4-4081-8128-f96330621cb0",
+      "category": "service",
+      "title": "Sonali Corporate iBanking",
+      "description": "কর্পোরেট গ্রাহকদের দোরগোড়ায় ব্যাংকিং সেবা পৌঁছে দেওয়ার লক্ষ্যে সোনালী ব্যাংক Sonali Corporate iBanking সেবা চালু করেছে। এর ফলে কর্পোরেট গ্রাহকগন অনলাইনে ২৪/৭ দ্রুত, সহজে ও নিরাপদে ব্যাংকিং সেবা গ্রহন করতে পারবেন।",
+      "source_url": "https://www.sonalibank.com.bd/sonali_corporate_ibanking.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:37.052204+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "কর্পোরেট গ্রাহকদের দোরগোড়ায় ব্যাংকিং সেবা পৌঁছে দেওয়ার লক্ষ্যে সোনালী ব্যাংক Sonali Corporate iBanking সেবা চালু করেছে। এর ফলে কর্পোরেট গ্রাহকগন অনলাইনে ২৪/৭ দ্রুত, সহজে ও নিরাপদে ব্যাংকিং সেবা গ্রহন করতে পারবেন।",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Sonali Corporate iBanking",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-d7965704-85ec-4370-a582-62e1582d744c",
+      "category": "service",
+      "title": "Sonali eWallet",
+      "description": "সোনালী ই-ওয়ালেট সোনালী ব্যাংকের ডেভেলপকৃত ২য় মোবাইল অ্যাপ। এটি একটি পরিপূর্ন ডিজিটাল ব্যাংকিং সল্যুশন। এই অ্যাপ ব্যবহার করে গ্রাহকেরা ঘরে বসে ব্যাংকিং সুবিধা পাচ্ছেন। ২০২১ সালে ১৭ মার্চ এই অ্যাপটি প্লে-স্টোরে উন্মুক্ত করা হয়। এর মধ্যে দিয়ে সোনালী ব্যাংক অ্যাপ ভিত্তিক ইন্টারনেট ব্যাংকিং জগতে তার নাম লেখায়। বর্তমানে অ্যাপটি এন্ড্রোয়েড এবং আই ও এস – দুই ভার্সনে পাওয়া যাচ্ছে। দেশ অথবা বিদেশ যেক",
+      "source_url": "https://www.sonalibank.com.bd/SonalieWallet.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:50:00.585191+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "সোনালী ই-ওয়ালেট সোনালী ব্যাংকের ডেভেলপকৃত ২য় মোবাইল অ্যাপ। এটি একটি পরিপূর্ন ডিজিটাল ব্যাংকিং সল্যুশন। এই অ্যাপ ব্যবহার করে গ্রাহকেরা ঘরে বসে ব্যাংকিং সুবিধা পাচ্ছেন। ২০২১ সালে ১৭ মার্চ এই অ্যাপটি প্লে-স্টোরে উন্মুক্ত করা হয়। এর মধ্যে দিয়ে সোনালী ব্যাংক অ্যাপ ভিত্তিক ইন্টারনেট ব্যাংকিং জগতে তার নাম লেখায়। বর্তমানে অ্যাপটি এন্ড্রোয়েড এবং আই ও এস – দুই ভার্সনে পাওয়া যাচ্ছে। দেশ অথবা বিদেশ যেক",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Sonali eWallet",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-e5d9d7fb-3e44-491f-8832-f7d2cbde1cdc",
+      "category": "service",
+      "title": "SonalieSheba.php",
+      "description": "'সোনালী ই-সেবা\" (Sonali eSheba) এপ দিয়ে গ্রাহক ব্যাংকে না গিয়ে ঘরে বসে ২ মিনিটেই একাউন্ট খুলতে পারবেন।",
+      "source_url": "https://www.sonalibank.com.bd/SonalieSheba.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:49:58.512575+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "'সোনালী ই-সেবা\" (Sonali eSheba) এপ দিয়ে গ্রাহক ব্যাংকে না গিয়ে ঘরে বসে ২ মিনিটেই একাউন্ট খুলতে পারবেন।",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "SonalieSheba.php",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-51930c94-71a2-476b-9982-23ce479619c8",
+      "category": "service",
+      "title": "Mobile Apps of Sonali Bank PLC",
+      "description": "সোনালী ই-সেবা সোনালী ব্যাংকের প্রথম মোবাইল অ্যাপ। এই অ্যাপের মাধ্যমে গ্রাহকেরা দেশ-বিদেশ যেকোন যায়গায় বসে জাতীয় পরিচয় পত্র, পাসপোর্ট ব্যবহার করে খুব দ্রুত সময়ের মধ্যে ব্যাংক একাউন্ট খুলতে পারেন। অ্যাপটি এন্ড্রোয়েড ও আই ও এস এই দুই ভার্সনে পাওয়া যাচ্ছে। সোনালী ই-সেবা অ্যাপটির মাধ্যমে ব্যাংক একাউন্ট খোলা ছাড়াও নতুন নতুন ফিচার যুক্ত করার কাজ চলমান রয়েছে। এই অ্যাপটি ব্যবহার করে গ্রাহকেরা নিম্",
+      "source_url": "https://www.sonalibank.com.bd/SonaliMobileApps.php",
+      "source_type": "website",
+      "publication_date": "2023-06-15",
+      "collection_timestamp": "2026-12-13T14:49:56.641059+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "সোনালী ই-সেবা সোনালী ব্যাংকের প্রথম মোবাইল অ্যাপ। এই অ্যাপের মাধ্যমে গ্রাহকেরা দেশ-বিদেশ যেকোন যায়গায় বসে জাতীয় পরিচয় পত্র, পাসপোর্ট ব্যবহার করে খুব দ্রুত সময়ের মধ্যে ব্যাংক একাউন্ট খুলতে পারেন। অ্যাপটি এন্ড্রোয়েড ও আই ও এস এই দুই ভার্সনে পাওয়া যাচ্ছে। সোনালী ই-সেবা অ্যাপটির মাধ্যমে ব্যাংক একাউন্ট খোলা ছাড়াও নতুন নতুন ফিচার যুক্ত করার কাজ চলমান রয়েছে। এই অ্যাপটি ব্যবহার করে গ্রাহকেরা নিম্",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Mobile Apps of Sonali Bank PLC",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-3778f10d-cfea-4561-be60-f0da95e7c064",
+      "category": "service",
+      "title": "SBPLC Card Services",
+      "description": "Visa Silver Credit Card: Upto 5,00,000 Limit. Dual Currency (BDT & USD). AD branch can give the facility of USD. 24/7 hours service. Minimum interest rate. Tax Payment Facility. Mobile Phone Re-charge . Cash withdrawal facility 50% of total limit from any ATM in Bangladesh. POS transaction facility 100% of total limit. Interest free POS transition within the limited time (maximum 50 days from the ",
+      "source_url": "https://www.sonalibank.com.bd/card.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:19.339293+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Visa Silver Credit Card: Upto 5,00,000 Limit. Dual Currency (BDT & USD). AD branch can give the facility of USD. 24/7 hours service. Minimum interest rate. Tax Payment Facility. Mobile Phone Re-charge . Cash withdrawal facility 50% of total limit from any ATM in Bangladesh. POS transaction facility 100% of total limit. Interest free POS transition within the limited time (maximum 50 days from the",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "SBPLC Card Services",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-e406f3e5-859e-4689-a30b-613ac0089229",
+      "category": "service",
+      "title": "Microsoft Word - investment.doc",
+      "description": "I ............................................................................................................................................",
+      "source_url": "https://www.sonalibank.com.bd/PDF_file/investment.pdf",
+      "source_type": "pdf",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:44:37.261454+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "I ............................................................................................................................................",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Microsoft Word - investment.doc",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-c39d790c-7d3e-49be-befa-f8403bda091c",
+      "category": "service",
+      "title": "rural.php",
+      "description": null,
+      "source_url": "https://www.sonalibank.com.bd/rural.php",
+      "source_type": "website",
+      "publication_date": "2021-08-29",
+      "collection_timestamp": "2026-12-13T14:50:32.255261+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": null,
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "rural.php",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-48366789-70a1-48b3-af7b-4508b3500028",
+      "category": "service",
+      "title": "Offshore Banking - Sonali Bank PLC",
+      "description": "Sonali Bank PLC has got the license to operate Offshore Banking from Foreign Exchange",
+      "source_url": "https://www.sonalibank.com.bd/offshore_banking/index.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:11.098337+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Sonali Bank PLC has got the license to operate Offshore Banking from Foreign Exchange",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Offshore Banking - Sonali Bank PLC",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-5e2b34ff-fd38-4fc8-aa2b-feae05cb3df7",
+      "category": "service",
+      "title": "ব্যাংকের অভিযোগ নিষ্পত্তি সংক্রান্ত তথ্যাদি",
+      "description": "Last updated on 30-09-2026 | Vigilance and Complaint Management Division",
+      "source_url": "https://www.sonalibank.com.bd/complainsettlement.php",
+      "source_type": "website",
+      "publication_date": "2026-09-30",
+      "collection_timestamp": "2026-12-13T14:50:40.569910+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Last updated on 30-09-2026 | Vigilance and Complaint Management Division",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "ব্যাংকের অভিযোগ নিষ্পত্তি সংক্রান্ত তথ্যাদি",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-618e637e-473b-4a55-b305-1bc11173cb2a",
+      "category": "service",
+      "title": "Sonali Bank PLC",
+      "description": "কর্পোরেট সামাজিক দায়বদ্ধতা (সিএসআর) কার্যক্রমের অংশ হিসেবে শিক্ষা বৃত্তি ২০২৫ প্রদানের নিমিত্ত দেশের দরিদ্র ও মেধাবী শিক্ষার্থীদের অনলাইনে সোনালী ব্যাংক পিএলসি এর ওয়েবসাইটের মাধ্যমে আবেদন আহবান করা যাচ্ছে Click Here || Auditor's Report and Financial Statement 31-12-2025 || অনলাইন প্রতারণা হতে সতর্ক থাকার আহ্বান : কার্ড/ই-ওয়ালেট/ইন্টারনেট ব্যাংকিং ইত্যাদির PIN/Password/OTP/CVV অন্য কারো সাথে শেয",
+      "source_url": "https://www.sonalibank.com.bd/",
+      "source_type": "website",
+      "publication_date": "2026-09-27",
+      "collection_timestamp": "2026-12-13T14:49:24.854621+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "কর্পোরেট সামাজিক দায়বদ্ধতা (সিএসআর) কার্যক্রমের অংশ হিসেবে শিক্ষা বৃত্তি ২০২৫ প্রদানের নিমিত্ত দেশের দরিদ্র ও মেধাবী শিক্ষার্থীদের অনলাইনে সোনালী ব্যাংক পিএলসি এর ওয়েবসাইটের মাধ্যমে আবেদন আহবান করা যাচ্ছে Click Here || Auditor's Report and Financial Statement 31-12-2025 || অনলাইন প্রতারণা হতে সতর্ক থাকার আহ্বান : কার্ড/ই-ওয়ালেট/ইন্টারনেট ব্যাংকিং ইত্যাদির PIN/Password/OTP/CVV অন্য কারো সাথে শেয",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Sonali Bank PLC",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-13a347ca-0898-46a1-b52a-5cb496b5e579",
+      "category": "service",
+      "title": "ancillary.php",
+      "description": "Sonali Bank PLC offers multiple special services with its network of branches throughout the country in addition to its normal banking operations.",
+      "source_url": "https://www.sonalibank.com.bd/ancillary.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:13.201837+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Sonali Bank PLC offers multiple special services with its network of branches throughout the country in addition to its normal banking operations.",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "ancillary.php",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-a525a9ee-df6b-43c4-b783-cf0ec2dce285",
+      "category": "service",
+      "title": "IT & Card Related Support of Sonali Bank PLC",
+      "description": "আইটি ও কার্ড সংক্রান্ত অভিযোগ নিষ্পত্তির সাপোর্ট-সার্ভিস সেল",
+      "source_url": "https://www.sonalibank.com.bd/it_card_support.php",
+      "source_type": "website",
+      "publication_date": "2025-07-22",
+      "collection_timestamp": "2026-12-13T14:50:48.282869+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "আইটি ও কার্ড সংক্রান্ত অভিযোগ নিষ্পত্তির সাপোর্ট-সার্ভিস সেল",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "IT & Card Related Support of Sonali Bank PLC",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-1a64fe1b-32c8-48e8-8391-f63b1b859136",
+      "category": "service",
+      "title": "blaze.php",
+      "description": "বিদেশ হতে ফরেন রেমিট্যান্স দেশের বেনিফিশিয়ারীর হিসাবে ২৪/৭ ভিত্তিতে ০৫(পাঁচ) সেকেন্ডের মধ্যে জমা হওয়ার একটি ডিজিটাল সেবা। সোনালী ব্যাংক পিএলসি, Homepay LLC এবং Information Technology Consultants Limited(ITCL) এর যৌথ উদ্যোগে গ্রাহকের হিসাবে এ সেবার মাধ্যমে রেমিট্যান্স জমা হবে।",
+      "source_url": "https://www.sonalibank.com.bd/blaze.php",
+      "source_type": "website",
+      "publication_date": "2021-08-29",
+      "collection_timestamp": "2026-12-13T14:51:00.520365+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "বিদেশ হতে ফরেন রেমিট্যান্স দেশের বেনিফিশিয়ারীর হিসাবে ২৪/৭ ভিত্তিতে ০৫(পাঁচ) সেকেন্ডের মধ্যে জমা হওয়ার একটি ডিজিটাল সেবা। সোনালী ব্যাংক পিএলসি, Homepay LLC এবং Information Technology Consultants Limited(ITCL) এর যৌথ উদ্যোগে গ্রাহকের হিসাবে এ সেবার মাধ্যমে রেমিট্যান্স জমা হবে।",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "blaze.php",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-6439bba8-5801-4703-9e97-eef42bc1c14a",
+      "category": "service",
+      "title": "SMS-Registration-Form.pdf",
+      "description": "I would like to subscribe the SMS Banking Service: (Please give tick mark)",
+      "source_url": "https://www.sonalibank.com.bd/PDF_file/forms/SMS-Registration-Form.pdf",
+      "source_type": "pdf",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:41:41.335993+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "I would like to subscribe the SMS Banking Service: (Please give tick mark)",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": [
+          "4. Bank will realize Tk. 50 + VAT from customer account as half yearly for each service (Push Pull"
+        ],
+        "product_name": "SMS-Registration-Form.pdf",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-af8b34f6-435d-4cec-9e48-454b7b0a6e33",
+      "category": "service",
+      "title": "Binimoy (a service of Sonali e-Wallet Mobile Apps)",
+      "description": "Contact Number: Email Address; ☎ Hotline 16639 ☎Global 8809610016639: [email protected]",
+      "source_url": "https://www.sonalibank.com.bd/binimoy.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:55.203469+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Contact Number: Email Address; ☎ Hotline 16639 ☎Global 8809610016639:",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Binimoy (a service of Sonali e-Wallet Mobile Apps)",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-7b47f183-a8ba-4ebb-aa04-4489324f2235",
+      "category": "service",
+      "title": "Sonali Bank PLC - Foreign Remittance Exchange Houses",
+      "description": "Mastercard Transaction Services (US) LLC (Formerly Transfast Remittance LLC)",
+      "source_url": "https://www.sonalibank.com.bd/list-of-exchange.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:53.118351+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Mastercard Transaction Services (US) LLC (Formerly Transfast Remittance LLC)",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Sonali Bank PLC - Foreign Remittance Exchange Houses",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "service-37b6e90d-cda8-4b6c-b85c-05e99c7141dd",
+      "category": "service",
+      "title": "Sonali Exchange Co. Inc. USA | Sonali Bank PLC",
+      "description": "Sonali Exchange Co., Inc., a subsidiary of Sonali Bank PLC, was incorporated on December 22, 1993, under Section 402 of the Business Corporation Law of the State of New York, USA. The company was licensed by the New York State Banking Department on October 17, 1994, and commenced operations as an international money transmitter on December 12, 1994. Sonali Exchange Co., Inc., USA, now has a money ",
+      "source_url": "https://www.sonalibank.com.bd/rem_usa.php",
+      "source_type": "website",
+      "publication_date": "2026-08-11",
+      "collection_timestamp": "2026-12-13T14:40:51.235249+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Sonali Exchange Co., Inc., a subsidiary of Sonali Bank PLC, was incorporated on December 22, 1993, under Section 402 of the Business Corporation Law of the State of New York, USA. The company was licensed by the New York State Banking Department on October 17, 1994, and commenced operations as an international money transmitter on December 12, 1994. Sonali Exchange Co., Inc., USA, now has a money",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Sonali Exchange Co. Inc. USA | Sonali Bank PLC",
+        "required_documents": null
+      }
+    }
+  ]
+}

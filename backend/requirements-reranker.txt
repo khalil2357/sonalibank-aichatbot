@@ -1,0 +1,2 @@
+# Optional: multilingual cross-encoder reranker (pulls PyTorch, ~1 GB). RERANKER_ENABLED=false skips it.
+sentence-transformers>=3.0

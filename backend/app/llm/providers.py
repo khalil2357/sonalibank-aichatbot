@@ -1,0 +1,13 @@
+"""Provider interfaces so model back-ends are replaceable (NFR-MNT-04)."""
+from collections.abc import AsyncIterator
+from typing import Protocol
+
+
+class EmbeddingProvider(Protocol):
+    async def embed(self, texts: list[str]) -> list[list[float]]: ...
+
+
+class LLMProvider(Protocol):
+    async def generate(self, system: str, user: str) -> str: ...
+    def stream(self, system: str, user: str) -> AsyncIterator[str]: ...
+    async def health(self) -> bool: ...

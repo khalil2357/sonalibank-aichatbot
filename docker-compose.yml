@@ -1,0 +1,173 @@
+# Sonali Bank AI Assistant - production-style local deployment.
+#   docker compose up -d --build                      (Linux server; Ollama in a container)
+#   docker compose -f docker-compose.yml -f docker-compose.mac.yml up -d --build   (macOS: Ollama runs natively)
+#   add -f docker-compose.gpu.yml on a Linux host with an NVIDIA GPU
+#   --profile monitoring adds Prometheus
+# Secrets come from .env (see .env.example); nothing secret is written in this file.
+name: sbl
+
+x-logging: &logging
+  driver: json-file
+  options: { max-size: "10m", max-file: "5" }
+
+networks:
+  edge:                       # nginx <-> internet
+  internal:                   # everything else; no route to the outside world
+    internal: true
+    ipam:
+      config: [{ subnet: 172.28.0.0/24 }]
+  egress:                     # services that must download models on first start
+    driver: bridge
+
+volumes:
+  pgdata:
+  redisdata:
+  qdrantdata:
+  ollamamodels:
+  appdata:                    # collected originals, processed text, exports, reports
+  hfmodels:                   # reranker weights cache
+  prometheus:
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: sbl_app
+      POSTGRES_DB: sbl_kb
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes: [pgdata:/var/lib/postgresql/data]
+    networks: [internal]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sbl_app -d sbl_kb"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    logging: *logging
+
+  redis:
+    image: redis:7-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--requirepass", "${REDIS_PASSWORD:?set REDIS_PASSWORD in .env}",
+              "--appendonly", "yes", "--maxmemory", "256mb", "--maxmemory-policy", "allkeys-lru"]
+    volumes: [redisdata:/data]
+    networks: [internal]
+    healthcheck:
+      test: ["CMD-SHELL", "redis-cli -a \"$$REDIS_PASSWORD\" --no-auth-warning ping | grep -q PONG"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    environment:
+      REDIS_PASSWORD: ${REDIS_PASSWORD}
+    logging: *logging
+
+  qdrant:
+    image: qdrant/qdrant:v1.20.3
+    restart: unless-stopped
+    volumes: [qdrantdata:/qdrant/storage]
+    networks: [internal]
+    environment:
+      QDRANT__TELEMETRY_DISABLED: "true"
+    healthcheck:
+      # the image has no curl/wget; use bash's /dev/tcp
+      test: ["CMD-SHELL", "bash -c 'exec 3<>/dev/tcp/127.0.0.1/6333 && printf \"GET /readyz HTTP/1.0\\r\\n\\r\\n\" >&3 && grep -q \"200 OK\" <&3'"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+    logging: *logging
+
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    volumes: [ollamamodels:/root/.ollama]
+    networks: [internal, egress]
+    environment:
+      OLLAMA_KEEP_ALIVE: 30m
+      OLLAMA_NUM_PARALLEL: "2"
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+    logging: *logging
+
+  ollama-init:                # one-shot: pull the generation and embedding models
+    image: ollama/ollama:latest
+    depends_on: { ollama: { condition: service_healthy } }
+    networks: [internal, egress]
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["/bin/sh", "-c", "ollama pull ${LLM_MODEL:-qwen3:8b} && ollama pull ${EMBEDDING_MODEL:-bge-m3}"]
+    restart: "no"
+    logging: *logging
+
+  backend:
+    build: { context: ., dockerfile: docker/backend/Dockerfile }
+    image: sbl/backend:1.0.0
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      APP_ENV: production
+      DATABASE_URL: postgresql+asyncpg://sbl_app:${POSTGRES_PASSWORD}@postgres:5432/sbl_kb
+      REDIS_URL: redis://:${REDIS_PASSWORD}@redis:6379/0
+      QDRANT_URL: http://qdrant:6333
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}
+      DATA_DIR: /data
+      COOKIE_SECURE: "true"
+      ENABLE_API_DOCS: "false"
+      TRUSTED_PROXIES: 172.28.0.10
+      CORS_ORIGINS: ${PUBLIC_ORIGIN:-https://localhost:8443}
+      HF_HOME: /models/hf
+    volumes:
+      - appdata:/data
+      - hfmodels:/models/hf
+    networks:
+      internal: {}
+      egress: {}              # first-start download of the reranker; remove once hfmodels is seeded
+    depends_on:
+      postgres: { condition: service_healthy }
+      redis:    { condition: service_healthy }
+      qdrant:   { condition: service_healthy }
+    deploy:
+      resources:
+        limits: { memory: 4g }
+    logging: *logging
+
+  frontend:
+    build: { context: ., dockerfile: docker/frontend/Dockerfile }
+    image: sbl/frontend:1.0.0
+    restart: unless-stopped
+    networks: [internal]
+    logging: *logging
+
+  nginx:
+    image: nginxinc/nginx-unprivileged:1.27-alpine
+    restart: unless-stopped
+    ports:
+      - "${HTTP_PORT:-8080}:8080"
+      - "${HTTPS_PORT:-8443}:8443"
+    volumes:
+      - ./docker/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./docker/nginx/certs:/etc/nginx/certs:ro
+    networks:
+      edge: {}
+      internal: { ipv4_address: 172.28.0.10 }
+    depends_on:
+      backend:  { condition: service_healthy }
+      frontend: { condition: service_healthy }
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/nginx-health"]
+      interval: 15s
+      timeout: 3s
+      retries: 5
+    logging: *logging
+
+  prometheus:
+    profiles: [monitoring]
+    image: prom/prometheus:v3.5.0
+    restart: unless-stopped
+    volumes:
+      - ./docker/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus:/prometheus
+    networks: [internal]
+    logging: *logging

@@ -1,0 +1,3785 @@
+[
+  {
+    "run_id": "17b4ac1c-9527-4b95-b895-36c8fc630d0d",
+    "started_at": "2026-12-13T14:39:56.797178+00:00",
+    "finished_at": "2026-12-13T14:41:47.263409+00:00",
+    "user_agent": "SonaliBankKB-Collector/1.0 (+authorised public knowledge-base project)",
+    "summary": {
+      "new": 50,
+      "failed": 4,
+      "skipped_irrelevant": 69,
+      "skipped_robots": 1,
+      "duplicate": 1
+    },
+    "events": [
+      {
+        "url": "https://www.sonalibank.com.bd/",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:39:58.998375+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/personal-loan.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:00.955433+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/nano-loan.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:03.011532+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/cmsme-loan.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:04.987930+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/UDYOG-scheme.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:07.093462+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/lending_interest_rate.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:08.969306+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/intt_rates.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:11.855590+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/schedule-of-charges.php?v=1",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:12.987640+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:15.242544+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/Hajj_Scheme.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:16.991642+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/card.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:19.339542+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/atmservices.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:21.510668+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/atm_location.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:23.164272+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/inland_branch.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:25.004645+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/branch_open_close_time.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:27.491609+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/swift_branch.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:29.420591+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonaliMobileApps.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:31.020809+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonalieSheba.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:33.368328+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonalieWallet.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:35.571358+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sonali_corporate_ibanking.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:37.052448+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonaliePaymentGateway.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:39.277963+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sms-services.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:41.067409+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/locker.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:43.073064+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/islami_banking.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:45.106942+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/remittance/index.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:47.060562+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rem_uk.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:49.414796+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rem_usa.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:51.235628+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/list-of-exchange.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:53.119077+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/binimoy.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:55.203609+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/complaintcell.php",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:40:57.336902+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimedDeposit",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:40:59.405922+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/it_card_support.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:01.882415+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/cdn-cgi/l/email-protection",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:01.882507+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:01.882641+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/profile.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:03.104742+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/abtsbl_bl.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:03.104798+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/mission.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:03.104823+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/overview.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:03.104845+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/chairman.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:03.104856+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/director.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:03.104863+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ceo.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:03.104870+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/dmd.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:03.104876+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/gmlist.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:03.104882+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/credit-rating.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:03.104889+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/wb_comments.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:03.104895+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/deposit-scheme/deposit-rd-accounts.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:05.227548+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rural.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:05.227653+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/micro_credit.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:05.227724+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:07.242314+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/indus_finance.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:07.242369+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/int_finance.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:09.641960+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/fc_ac.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:09.642009+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/bond.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:09.642031+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Brochure_Letter_RDIRWSP_opt.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:09.642064+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/security-investment-window.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:09.642091+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Customer_service_Assessing_methodology.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:09.642687+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/offshore_banking/index.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:11.098382+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/agentbanking/index.php",
+        "outcome": "skipped_robots",
+        "http_status": null,
+        "reason": "disallowed by robots.txt",
+        "at": "2026-12-13T14:41:11.098447+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ancillary.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:13.202186+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/blaze.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:16.204543+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/representative.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:16.204669+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/islami_banking_window_list.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:17.603060+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/overseas_branch.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:19.174216+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ad_branch.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:21.747137+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/treasury.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:23.161224+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/passport_br.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:23.161450+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/literacy",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:23.161507+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/gpms/index.html",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:23.161688+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/csr/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:23.161731+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/foreign_exchange_tran/schedule_of_charges_foreign_2021.pdf?v1",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:25.276321+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:25.276504+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/complainsettlement.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:25.276637+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/info_officer.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:25.276758+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/welfare_officer.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:25.276854+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/CodeOfConduct/BB_code_of_conduct_coc_16.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:25.277072+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/all_notices/notice_results",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:25.277120+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/financialreport/2026/auditors_report_financial_statement_2025.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:25.277142+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:27.246254+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/rti.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:27.246426+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/grs.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:27.246488+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/SBL_Whistleblower_Policy_2023.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:41:29.192155+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/aml-guidelines-on-ML-TF.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:29.192589+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/innovation/",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:29.192722+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sps/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:29.192809+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/innovation/sps-committee.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:29.192911+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/upload/fxrate-13-12-2026.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:29.192938+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/all_notices/circulars/",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:29.193030+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/tender.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:29.193054+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/auction.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:29.193077+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sonali-bank-isms-policy.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:31.444626+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/rcd_taget/rcd_targets_2016.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:41:31.444722+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/downloads.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:31.444814+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/link.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:31.444877+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/noc.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:31.444976+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-form.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:33.199418+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-circular.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:35.131773+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf?v=1",
+        "outcome": "duplicate",
+        "http_status": 200,
+        "reason": "same content as https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf",
+        "at": "2026-12-13T14:41:37.338260+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/swift_br_list/swift_br_list_2022.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:39.226711+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/forms/SMS-Registration-Form.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:41.336133+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Binimoy_User_Manual.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:41:43.304452+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2025/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:43.304551+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2025/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:43.304816+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2024/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:43.304852+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2024/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:43.304877+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2023/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:43.304903+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2023/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:43.304924+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2022/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:43.304945+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2022/Parishistho-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:43.304967+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimed-2021.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:41:45.261336+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimed-2020.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:41:47.254926+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaim-2019.htm",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.255034+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/chalan.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.255223+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/00_NIS_workplan_2024-2025_final.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.255288+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/Department_Guideline_2024-25.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.255341+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/1.2__NIS_Ethics_Committee_SBL.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.255373+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/focalPoint.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.255412+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/17-18_minutes-1st.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.255450+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2023-2024/sonali_bank_plc_NIS_award_2023-2024_final.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.255486+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/digi_focalPoint.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.255533+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/BB_code_of_conduct_coc_16.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.255987+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/SBL_code_of_conduct.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.256037+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-csd.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.256158+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-itdp.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.256263+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-eed.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.256425+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2025-eed.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:41:47.256549+00:00"
+      }
+    ]
+  },
+  {
+    "run_id": "b9b30921-93ca-4c3f-a5ac-d0303a16e899",
+    "started_at": "2026-12-13T14:42:24.745563+00:00",
+    "finished_at": "2026-12-13T14:44:44.182398+00:00",
+    "user_agent": "SonaliBankKB-Collector/1.0 (+authorised public knowledge-base project)",
+    "summary": {
+      "new_version": 28,
+      "unchanged": 22,
+      "failed": 5,
+      "new": 12,
+      "skipped_irrelevant": 63,
+      "skipped_robots": 1,
+      "duplicate": 1
+    },
+    "events": [
+      {
+        "url": "https://www.sonalibank.com.bd/",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:27.734155+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/personal-loan.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:28.979433+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/nano-loan.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:30.988994+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/cmsme-loan.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:32.990515+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/UDYOG-scheme.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:34.985280+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/lending_interest_rate.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:36.931592+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/intt_rates.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:42:38.824073+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/schedule-of-charges.php?v=1",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:40.960783+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:42:42.839432+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/Hajj_Scheme.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:44.997823+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/card.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:46.986307+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/atmservices.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:50.708299+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/atm_location.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:51.070728+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/inland_branch.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:53.144864+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/branch_open_close_time.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:55.307264+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/swift_branch.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:57.283491+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonaliMobileApps.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:42:59.004324+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonalieSheba.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:00.977056+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonalieWallet.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:02.974352+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sonali_corporate_ibanking.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:04.974244+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonaliePaymentGateway.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:06.996496+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sms-services.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:09.512896+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/locker.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:11.261487+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/islami_banking.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:12.991196+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/remittance/index.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:15.155230+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rem_uk.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:17.318208+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rem_usa.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:19.113709+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/list-of-exchange.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:21.128553+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/binimoy.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:23.009727+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/complaintcell.php",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:43:25.002784+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimedDeposit",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:27.081792+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/deposit-scheme/deposit-rd-accounts.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:29.988146+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/fc_ac.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:31.030037+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/bond.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:33.118974+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rural.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:36.056151+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/micro_credit.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:37.325961+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/indus_finance.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:39.052707+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/security-investment-window.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:42.067877+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/complainsettlement.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:43.050383+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/aml-guidelines-on-ML-TF.php",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:45.056018+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Brochure_Letter_RDIRWSP_opt.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:47.111221+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:49.164703+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/it_card_support.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:51.080942+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/cdn-cgi/l/email-protection",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:43:51.081100+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:43:51.081236+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/profile.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:53.383816+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/abtsbl_bl.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:43:53.383891+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/mission.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:43:53.383917+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/overview.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:43:53.383939+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/chairman.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:43:53.383947+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/director.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:43:53.383953+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ceo.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:43:53.383959+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/dmd.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:43:53.383965+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/gmlist.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:43:53.383971+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/credit-rating.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:43:53.383981+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/wb_comments.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:43:53.383987+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/int_finance.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:55.058226+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Customer_service_Assessing_methodology.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:57.165279+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/offshore_banking/index.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:43:59.105989+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/agentbanking/index.php",
+        "outcome": "skipped_robots",
+        "http_status": null,
+        "reason": "disallowed by robots.txt",
+        "at": "2026-12-13T14:43:59.106255+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ancillary.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:44:01.641363+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/blaze.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:44:03.109789+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/representative.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:03.109922+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/islami_banking_window_list.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:44:05.387534+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/overseas_branch.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:44:07.384048+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ad_branch.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:44:09.104905+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/treasury.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:44:11.343086+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/passport_br.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:11.343133+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/literacy",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:44:11.343145+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/gpms/index.html",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:11.343185+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/csr/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:44:11.343193+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/foreign_exchange_tran/schedule_of_charges_foreign_2021.pdf?v1",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:44:13.118401+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:44:13.118481+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/info_officer.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:13.118524+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/welfare_officer.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:13.118552+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/CodeOfConduct/BB_code_of_conduct_coc_16.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:13.118657+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/all_notices/notice_results",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:44:13.118671+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/financialreport/2026/auditors_report_financial_statement_2025.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:44:13.118680+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:44:15.084534+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/rti.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:15.084605+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/grs.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:15.084643+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/SBL_Whistleblower_Policy_2023.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:44:17.000731+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/innovation/",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:17.000878+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sps/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:17.000917+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/innovation/sps-committee.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:17.000966+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/upload/fxrate-13-12-2026.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:44:17.000978+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/all_notices/circulars/",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:44:17.001009+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/tender.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:44:17.001025+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/auction.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:44:17.001034+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sonali-bank-isms-policy.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:44:19.400497+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/rcd_taget/rcd_targets_2016.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:44:19.400558+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/downloads.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:19.400668+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/link.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:19.401253+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/noc.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:19.401374+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-form.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:44:21.011589+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-circular.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:44:23.012879+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf?v=1",
+        "outcome": "duplicate",
+        "http_status": 200,
+        "reason": "same content as https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf",
+        "at": "2026-12-13T14:44:25.278299+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/swift_br_list/swift_br_list_2022.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:44:27.019518+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/forms/SMS-Registration-Form.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:44:29.241328+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Binimoy_User_Manual.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:44:31.024723+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2025/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:31.024840+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2025/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:31.024891+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2024/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:31.024928+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2024/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:31.024962+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2023/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:31.024997+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2023/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:31.025030+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2022/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:31.025068+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2022/Parishistho-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:31.025104+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimed-2021.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:44:33.029463+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimed-2020.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:44:35.041262+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaim-2019.htm",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:35.041500+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/download.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:35.041641+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/wedb.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:35.041716+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/investment.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:44:37.261540+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/premium.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:37.261627+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:37.261663+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/branch.php",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:44:39.132034+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/aml-books/Risk-Assessment-Management-Guidelines-onMLTF-v5.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:44:44.173102+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/chalan.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.173398+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/00_NIS_workplan_2024-2025_final.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.173615+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/Department_Guideline_2024-25.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.173679+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/1.2__NIS_Ethics_Committee_SBL.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.173723+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/focalPoint.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.174182+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/17-18_minutes-1st.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.174302+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2023-2024/sonali_bank_plc_NIS_award_2023-2024_final.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.174615+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/digi_focalPoint.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.174785+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/BB_code_of_conduct_coc_16.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.174844+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/SBL_code_of_conduct.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.174882+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-csd.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.174913+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-itdp.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.174952+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-eed.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.174977+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2025-eed.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:44:44.175003+00:00"
+      }
+    ]
+  },
+  {
+    "run_id": "6742b8d4-6607-44ff-ab80-291e2e445419",
+    "started_at": "2026-12-13T14:45:43.769910+00:00",
+    "finished_at": "2026-12-13T14:48:00.421855+00:00",
+    "user_agent": "SonaliBankKB-Collector/1.0 (+authorised public knowledge-base project)",
+    "summary": {
+      "unchanged": 62,
+      "failed": 5,
+      "skipped_irrelevant": 63,
+      "skipped_robots": 1,
+      "duplicate": 1
+    },
+    "events": [
+      {
+        "url": "https://www.sonalibank.com.bd/",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:45:46.310322+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/personal-loan.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:45:47.966326+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/nano-loan.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:45:50.028671+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/cmsme-loan.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:45:52.055085+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/UDYOG-scheme.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:45:54.021824+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/lending_interest_rate.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:45:55.956028+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/intt_rates.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:45:57.870662+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/schedule-of-charges.php?v=1",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:45:59.962311+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:46:01.872463+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/Hajj_Scheme.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:04.549929+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/card.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:05.976196+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/atmservices.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:07.974069+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/atm_location.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:10.140930+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/inland_branch.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:12.002277+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/branch_open_close_time.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:14.013663+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/swift_branch.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:16.007895+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonaliMobileApps.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:18.071614+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonalieSheba.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:19.991786+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonalieWallet.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:22.004694+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sonali_corporate_ibanking.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:24.304696+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonaliePaymentGateway.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:26.019576+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sms-services.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:28.018941+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/locker.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:30.009868+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/islami_banking.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:32.017040+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/remittance/index.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:34.173555+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rem_uk.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:36.392902+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rem_usa.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:38.142863+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/list-of-exchange.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:40.065571+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/binimoy.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:42.017467+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/complaintcell.php",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:46:44.068660+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimedDeposit",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:46.362686+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/deposit-scheme/deposit-rd-accounts.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:48.105172+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/fc_ac.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:50.196844+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/bond.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:52.551161+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rural.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:54.308163+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/micro_credit.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:56.830453+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/indus_finance.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:46:58.075967+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/security-investment-window.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:00.344833+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/complainsettlement.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:02.096892+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/aml-guidelines-on-ML-TF.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:04.087551+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Brochure_Letter_RDIRWSP_opt.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:47:05.976863+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:08.147008+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/it_card_support.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:10.085659+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/cdn-cgi/l/email-protection",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:10.085760+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:10.085884+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/profile.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:12.082164+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/abtsbl_bl.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:12.082826+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/mission.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:12.084317+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/overview.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:12.084419+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/chairman.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:12.084591+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/director.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:12.085493+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ceo.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:12.085537+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/dmd.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:12.085591+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/gmlist.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:12.086779+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/credit-rating.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:12.087054+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/wb_comments.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:12.087120+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/int_finance.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:14.361318+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Customer_service_Assessing_methodology.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:47:15.991914+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/offshore_banking/index.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:19.100032+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/agentbanking/index.php",
+        "outcome": "skipped_robots",
+        "http_status": null,
+        "reason": "disallowed by robots.txt",
+        "at": "2026-12-13T14:47:19.100241+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ancillary.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:20.151087+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/blaze.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:22.250037+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/representative.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:22.250170+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/islami_banking_window_list.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:24.113787+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/overseas_branch.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:26.258700+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ad_branch.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:28.530174+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/treasury.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:30.098569+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/passport_br.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:30.098649+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/literacy",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:30.098674+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/gpms/index.html",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:30.098719+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/csr/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:30.098731+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/foreign_exchange_tran/schedule_of_charges_foreign_2021.pdf?v1",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:47:32.008186+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:32.008283+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/info_officer.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:32.008332+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/welfare_officer.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:32.008367+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/CodeOfConduct/BB_code_of_conduct_coc_16.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:32.008408+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/all_notices/notice_results",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:32.008420+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/financialreport/2026/auditors_report_financial_statement_2025.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:32.008442+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:34.120250+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/rti.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:34.120377+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/grs.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:34.120422+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/SBL_Whistleblower_Policy_2023.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:47:36.193094+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/innovation/",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:36.193188+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sps/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:36.193232+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/innovation/sps-committee.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:36.193274+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/upload/fxrate-13-12-2026.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:36.193283+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/all_notices/circulars/",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:36.193325+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/tender.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:36.193344+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/auction.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:36.193353+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sonali-bank-isms-policy.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:47:39.021114+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/rcd_taget/rcd_targets_2016.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:47:39.021184+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/downloads.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:39.021275+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/link.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:39.021338+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/noc.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:39.021494+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-form.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:47:40.025920+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-circular.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:47:42.030548+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf?v=1",
+        "outcome": "duplicate",
+        "http_status": 200,
+        "reason": "same content as https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf",
+        "at": "2026-12-13T14:47:44.291547+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/swift_br_list/swift_br_list_2022.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:47:46.036844+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/forms/SMS-Registration-Form.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:47:48.052079+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Binimoy_User_Manual.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:47:50.051543+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2025/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:50.051677+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2025/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:50.051747+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2024/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:50.051815+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2024/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:50.051869+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2023/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:50.052027+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2023/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:50.052178+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2022/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:50.052337+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2022/Parishistho-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:50.052513+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimed-2021.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:47:52.265804+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimed-2020.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:47:54.225856+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaim-2019.htm",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:54.226032+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/download.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:54.226197+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/wedb.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:54.226254+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/investment.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:47:56.058979+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/premium.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:56.059050+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:47:56.059077+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/branch.php",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:48:00.401144+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/aml-books/Risk-Assessment-Management-Guidelines-onMLTF-v5.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:48:00.416833+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/chalan.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.416941+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/00_NIS_workplan_2024-2025_final.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417594+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/Department_Guideline_2024-25.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417656+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/1.2__NIS_Ethics_Committee_SBL.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417697+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/focalPoint.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417730+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/17-18_minutes-1st.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417772+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2023-2024/sonali_bank_plc_NIS_award_2023-2024_final.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417811+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/digi_focalPoint.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417857+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/BB_code_of_conduct_coc_16.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417891+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/SBL_code_of_conduct.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417921+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-csd.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417954+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-itdp.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.417984+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-eed.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.418012+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2025-eed.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:48:00.418048+00:00"
+      }
+    ]
+  },
+  {
+    "run_id": "fea4980f-04b2-4c72-a0a3-20ab57132ccc",
+    "started_at": "2026-12-13T14:49:22.007428+00:00",
+    "finished_at": "2026-12-13T14:51:49.106618+00:00",
+    "user_agent": "SonaliBankKB-Collector/1.0 (+authorised public knowledge-base project)",
+    "summary": {
+      "new_version": 15,
+      "unchanged": 47,
+      "failed": 5,
+      "skipped_irrelevant": 66,
+      "skipped_robots": 1,
+      "duplicate": 1,
+      "new": 5
+    },
+    "events": [
+      {
+        "url": "https://www.sonalibank.com.bd/",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:24.864015+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/personal-loan.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:26.677037+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/nano-loan.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:28.258198+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/cmsme-loan.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:30.410057+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/UDYOG-scheme.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:32.279337+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/lending_interest_rate.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:34.172303+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/intt_rates.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:49:36.081848+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/schedule-of-charges.php?v=1",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:39.204579+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:49:40.084221+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/Hajj_Scheme.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:42.271049+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/card.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:44.195415+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/atmservices.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:46.182056+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/atm_location.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:48.819701+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/inland_branch.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:50.191402+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/branch_open_close_time.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:52.255104+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/swift_branch.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:54.221680+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonaliMobileApps.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:56.646010+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonalieSheba.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:49:58.515679+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonalieWallet.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:00.587425+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sonali_corporate_ibanking.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:02.325723+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/SonaliePaymentGateway.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:04.261205+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sms-services.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:06.243126+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/locker.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:08.756210+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/islami_banking.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:10.246679+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/remittance/index.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:12.267169+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rem_uk.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:14.624188+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rem_usa.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:16.421712+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/list-of-exchange.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:18.345330+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/binimoy.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:20.584405+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/complaintcell.php",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:50:22.258454+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimedDeposit",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:24.335920+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/deposit-scheme/deposit-rd-accounts.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:26.937221+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/fc_ac.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:28.346137+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/bond.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:30.357883+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/rural.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:32.257954+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/micro_credit.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:34.261618+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/indus_finance.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:36.420545+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/security-investment-window.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:39.302129+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/complainsettlement.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:40.575574+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/aml-guidelines-on-ML-TF.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:42.413958+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Brochure_Letter_RDIRWSP_opt.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:50:44.180197+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/loan-and-advances/sme-loan.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:46.417464+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/main.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:50:46.417527+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/it_card_support.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:48.285385+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/cdn-cgi/l/email-protection",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:50:48.285466+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:50:48.285586+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/profile.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:50.484334+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/abtsbl_bl.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:50:50.484383+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/mission.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:50:50.484409+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/overview.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:50:50.484432+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/chairman.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:50:50.484444+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/director.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:50:50.484456+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ceo.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:50:50.484463+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/dmd.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:50:50.484469+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/gmlist.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:50:50.484477+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/credit-rating.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:50:50.484483+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/wb_comments.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:50:50.484490+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/int_finance.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:52.291823+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Customer_service_Assessing_methodology.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:50:54.200700+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/offshore_banking/index.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:56.287474+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/agentbanking/index.php",
+        "outcome": "skipped_robots",
+        "http_status": null,
+        "reason": "disallowed by robots.txt",
+        "at": "2026-12-13T14:50:56.287663+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ancillary.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:50:58.357262+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/blaze.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:00.526464+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/representative.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:00.526601+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/islami_banking_window_list.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:02.624181+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/overseas_branch.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:04.331445+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/ad_branch.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:06.443562+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/treasury.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:08.331078+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/passport_br.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:08.331246+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/literacy",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:08.331384+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/gpms/index.html",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:08.331481+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/csr/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:08.331502+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/foreign_exchange_tran/schedule_of_charges_foreign_2021.pdf?v1",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:51:10.221366+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:10.221470+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/info_officer.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:10.221649+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/welfare_officer.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:10.221786+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/CodeOfConduct/BB_code_of_conduct_coc_16.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:10.221950+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/all_notices/notice_results",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:10.221993+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/financialreport/2026/auditors_report_financial_statement_2025.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:10.222013+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis.php",
+        "outcome": "new_version",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:12.454597+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/rti.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:12.454704+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/grs.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:12.454763+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/SBL_Whistleblower_Policy_2023.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:51:14.395010+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/innovation/",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:14.395266+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sps/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:14.395430+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/innovation/sps-committee.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:14.395618+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/upload/fxrate-13-12-2026.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:14.395649+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/all_notices/circulars/",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:14.395708+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/tender.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:14.395726+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/auction.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:14.395742+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/sonali-bank-isms-policy.php",
+        "outcome": "unchanged",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:16.414772+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/rcd_taget/rcd_targets_2016.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:16.414845+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/downloads.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:16.414932+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/link.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:16.415087+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/noc.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:16.415250+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-form.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:51:18.234559+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/udyog/udyog-circular.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:51:20.242192+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/frontend/lending_interest_rate",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:20.242279+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf?v=1",
+        "outcome": "duplicate",
+        "http_status": 200,
+        "reason": "same content as https://www.sonalibank.com.bd/PDF_file/schedule_of_charges/schedule_of_charges.pdf",
+        "at": "2026-12-13T14:51:22.546743+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/feedback/index.php/branches/get_branches",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "excluded pattern",
+        "at": "2026-12-13T14:51:22.554615+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/swift_br_list/swift_br_list_2022.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:51:24.247285+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/forms/SMS-Registration-Form.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:51:26.257071+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/locker-branch-list-sonali-bank.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:28.476089+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/islami_banking/islami_banking_overview.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:32.306228+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/Binimoy_User_Manual.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:51:32.318925+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2025/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:32.319084+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2025/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:32.319145+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2024/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:32.319214+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2024/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:32.319269+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2023/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:32.319336+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2023/PARISISTHO-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:32.319392+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2022/PARISISTHO-KHA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:32.319459+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/2022/Parishistho-GA.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:32.319517+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimed-2021.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:51:34.492794+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaimed-2020.pdf",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:51:36.461866+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/unclaim-2019.htm",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:36.462087+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/download.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:36.462276+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/wedb.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:36.462357+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/investment.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:51:38.326394+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/premium.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:38.326561+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/rural_credit_2021.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:40.609802+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/micro-credit.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:42.714201+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/index.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:42.714438+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/branch.php",
+        "outcome": "failed",
+        "http_status": 404,
+        "reason": "HTTP 404",
+        "at": "2026-12-13T14:51:44.446437+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/aml-books/Risk-Assessment-Management-Guidelines-onMLTF-v5.pdf",
+        "outcome": "unchanged",
+        "http_status": 304,
+        "reason": null,
+        "at": "2026-12-13T14:51:46.339540+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/chalan.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.339718+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/00_NIS_workplan_2024-2025_final.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.339988+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2024-2025/Department_Guideline_2024-25.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.340193+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/1.2__NIS_Ethics_Committee_SBL.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.340316+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/focalPoint.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.340420+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/17-18_minutes-1st.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.340630+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/2023-2024/sonali_bank_plc_NIS_award_2023-2024_final.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.340883+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/digi_focalPoint.php",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.341086+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/BB_code_of_conduct_coc_16.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.341192+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/SBL_code_of_conduct.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.341321+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-csd.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.341436+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-itdp.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.341540+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2024-eed.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.341647+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/nis/nis/procurement_plan_2025-eed.pdf",
+        "outcome": "skipped_irrelevant",
+        "http_status": null,
+        "reason": "not banking-product related",
+        "at": "2026-12-13T14:51:46.341751+00:00"
+      },
+      {
+        "url": "https://www.sonalibank.com.bd/PDF_file/policy/ICT-policy-for-stakeholders.pdf",
+        "outcome": "new",
+        "http_status": 200,
+        "reason": null,
+        "at": "2026-12-13T14:51:49.101307+00:00"
+      }
+    ]
+  },
+  {
+    "run_id": "13cbaa90-09bd-4b1b-9bef-c01ae6403259",
+    "started_at": "2026-12-13T14:54:53.268720+00:00",
+    "finished_at": "2026-12-13T14:54:53.308496+00:00",
+    "user_agent": "SonaliBankKB-Collector/1.0 (+authorised public knowledge-base project)",
+    "summary": {},
+    "events": []
+  },
+  {
+    "run_id": "13021f84-e5dd-4f24-aca2-9872bf8c5ea9",
+    "started_at": "2026-12-13T15:26:48.572072+00:00",
+    "finished_at": "2026-12-13T15:26:48.595998+00:00",
+    "user_agent": "SonaliBankKB-Collector/1.0 (+authorised public knowledge-base project)",
+    "summary": {},
+    "events": []
+  }
+]

@@ -1,0 +1,7 @@
+# Linux host with an NVIDIA GPU and the NVIDIA Container Toolkit installed.
+services:
+  ollama:
+    deploy:
+      resources:
+        reservations:
+          devices: [{ driver: nvidia, count: all, capabilities: [gpu] }]

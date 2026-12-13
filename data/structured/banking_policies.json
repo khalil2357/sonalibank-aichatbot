@@ -1,0 +1,102 @@
+{
+  "generated_at": "2026-12-13T17:10:51.609254+00:00",
+  "schema_version": "1.0",
+  "record_count": 4,
+  "records": [
+    {
+      "id": "policy-349a685b-c588-4bb2-84e4-70f37daeb66a",
+      "category": "policy",
+      "title": "Risk Assessment & Management Guidelines on ML&TF",
+      "description": "Serial: 1; Version: V 5.0; Book Title: রিস্ক অ্যাসেসমেন্ট এন্ড ম্যানেজমেন্ট গাইডলাইন্স অন মানি লন্ডারিং এন্ড টেররিস্ট ফাইন্যান্সিং( Published book ); Download: Download",
+      "source_url": "https://www.sonalibank.com.bd/aml-guidelines-on-ML-TF.php",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:43:45.055929+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Serial: 1; Version: V 5.0; Book Title: রিস্ক অ্যাসেসমেন্ট এন্ড ম্যানেজমেন্ট গাইডলাইন্স অন মানি লন্ডারিং এন্ড টেররিস্ট ফাইন্যান্সিং( Published book ); Download: Download",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Risk Assessment & Management Guidelines on ML&TF",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "policy-b9863793-80ea-4156-8b08-b7007d4d9fe8",
+      "category": "policy",
+      "title": "Schedule of Charges - Sonali Bank PLC",
+      "description": "This browser does not support PDFs. Please download the PDF to view it: Download PDF.",
+      "source_url": "https://www.sonalibank.com.bd/schedule-of-charges.php?v=1",
+      "source_type": "website",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:40:12.987558+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "This browser does not support PDFs. Please download the PDF to view it: Download PDF.",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "Schedule of Charges - Sonali Bank PLC",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "policy-1c30b2d9-aa5a-4229-8b4f-2b16aa7b7293",
+      "category": "policy",
+      "title": "Combined PDF",
+      "description": "Version: Owner; : 05: : Money Laundering and Terrorism Financing Prevention Division",
+      "source_url": "https://www.sonalibank.com.bd/aml-books/Risk-Assessment-Management-Guidelines-onMLTF-v5.pdf",
+      "source_type": "pdf",
+      "publication_date": null,
+      "collection_timestamp": "2026-12-13T14:44:44.172522+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Version: Owner; : 05: : Money Laundering and Terrorism Financing Prevention Division",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": [
+          "c) In case of company, the controlling shareholder and shareholder holding 20%",
+          "person should continue to be subject to risk-based EDD for a period of at least 12 months",
+          "b) owns a prescribed threshold, 20% as per Bangladeshi regulation of the company or",
+          "2. Monthly CTR must be submitted to the BFIU within 21st day of the following",
+          "Account Statement (for at least 1 year) of the concerned account and related other",
+          "withdrawal Limit BDT 1; on-site & off-site; alerts/Audit findings/; Sanction Screening, TP, Transaction"
+        ],
+        "product_name": "Combined PDF",
+        "required_documents": null
+      }
+    },
+    {
+      "id": "policy-87153862-8143-4b73-9d3d-c4556950b2ad",
+      "category": "policy",
+      "title": "nis.php",
+      "description": "Last updated on 15-04-2026 | Human Resource Development Division",
+      "source_url": "https://www.sonalibank.com.bd/nis/nis.php",
+      "source_type": "website",
+      "publication_date": "2026-04-15",
+      "collection_timestamp": "2026-12-13T14:51:12.448055+00:00",
+      "last_verification_date": "2026-12-13",
+      "verification_status": "approved",
+      "document_version": 1,
+      "data": {
+        "summary": "Last updated on 15-04-2026 | Human Resource Development Division",
+        "features": null,
+        "conditions": null,
+        "eligibility": null,
+        "key_figures": null,
+        "product_name": "nis.php",
+        "required_documents": null
+      }
+    }
+  ]
+}

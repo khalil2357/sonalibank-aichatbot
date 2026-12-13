@@ -1,0 +1,523 @@
+alembic==1.20.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+annotated-doc==0.0.7
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   fastapi
+    #   typer
+annotated-types==0.8.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   pydantic
+anyio==4.16.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   fastapi
+    #   httpx
+    #   httpx2
+    #   starlette
+    #   watchfiles
+argon2-cffi==25.1.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+argon2-cffi-bindings==26.2.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   argon2-cffi
+asyncpg==0.32.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+attrs==26.1.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   jsonschema
+    #   referencing
+beautifulsoup4==4.15.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+certifi==2026.11.20
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   httpcore
+    #   httpx
+cffi==2.1.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   argon2-cffi-bindings
+charset-normalizer==3.5.3
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   reportlab
+click==8.5.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   huggingface-hub
+    #   uvicorn
+cloudpickle==3.1.3
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   joblib
+cuda-bindings==13.5.1
+    # via torch
+cuda-pathfinder==1.9.1
+    # via cuda-bindings
+cuda-toolkit==13.2.2
+    # via torch
+fastapi==0.168.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+filelock==4.5.3
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   huggingface-hub
+    #   torch
+flatbuffers==26.12.11
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   onnxruntime
+fonttools==4.69.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+fsspec==2026.9.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   huggingface-hub
+    #   torch
+greenlet==3.5.6
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   sqlalchemy
+grpcio==1.86.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   qdrant-client
+h11==0.16.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   httpcore
+    #   httpcore2
+    #   uvicorn
+h2==4.4.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   httpx
+hf-xet==1.8.2
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   huggingface-hub
+hpack==4.2.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   h2
+httpcore==1.0.9
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   httpx
+httpcore2==2.18.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   httpx2
+httptools==0.9.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   uvicorn
+httpx==0.29.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+    #   qdrant-client
+httpx2==2.18.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   huggingface-hub
+huggingface-hub==2.7.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   kernels
+    #   sentence-transformers
+    #   tokenizers
+    #   transformers
+hyperframe==6.1.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   h2
+idna==3.22
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   anyio
+    #   httpx
+    #   httpx2
+jinja2==3.1.6
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   torch
+joblib==1.6.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   scikit-learn
+jsonschema==4.26.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+jsonschema-specifications==2025.9.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   jsonschema
+kernels==0.19.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   transformers
+lxml==6.2.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+mako==1.4.3
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   alembic
+markdown-it-py==4.3.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   rich
+markupsafe==3.0.4
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   jinja2
+    #   mako
+mdurl==0.1.2
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   markdown-it-py
+mpmath==1.3.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   sympy
+narwhals==2.31.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   scikit-learn
+networkx==3.7
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   pymupdf
+    #   torch
+numpy==2.5.5
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   onnxruntime
+    #   pymupdf
+    #   qdrant-client
+    #   scikit-learn
+    #   scipy
+    #   sentence-transformers
+    #   transformers
+nvidia-cublas==13.4.1.3
+    # via
+    #   cuda-toolkit
+    #   nvidia-cudnn-cu13
+    #   nvidia-cusolver
+nvidia-cuda-cccl==13.3.5.0.6
+    # via nvidia-nvshmem-cu13
+nvidia-cuda-cupti==13.2.86
+    # via cuda-toolkit
+nvidia-cuda-nvrtc==13.2.86
+    # via
+    #   cuda-toolkit
+    #   nvidia-cublas
+nvidia-cuda-runtime==13.2.86
+    # via cuda-toolkit
+nvidia-cudnn-cu13==9.26.0.51
+    # via torch
+nvidia-cufft==12.2.0.57
+    # via cuda-toolkit
+nvidia-cufile==1.17.1.22
+    # via cuda-toolkit
+nvidia-cusolver==12.2.0.11
+    # via cuda-toolkit
+nvidia-cusparse==12.7.10.12
+    # via
+    #   cuda-toolkit
+    #   nvidia-cusolver
+nvidia-cusparselt-cu13==0.8.1
+    # via torch
+nvidia-nccl-cu13==2.30.7
+    # via torch
+nvidia-nvjitlink==13.5.79
+    # via
+    #   cuda-toolkit
+    #   nvidia-cufft
+    #   nvidia-cusolver
+    #   nvidia-cusparse
+nvidia-nvshmem-cu13==3.7.2
+    # via torch
+nvidia-nvtx==13.2.86
+    # via cuda-toolkit
+onnxruntime==1.32.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   pymupdf
+opentelemetry-api==1.46.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   fastapi
+packaging==26.4
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   huggingface-hub
+    #   kernels
+    #   onnxruntime
+    #   transformers
+pillow==13.0.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   reportlab
+portalocker==4.4.2
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   qdrant-client
+prometheus-client==0.26.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+protobuf==7.37.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   onnxruntime
+    #   qdrant-client
+psutil==7.2.2
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   pymupdf
+pycparser==3.12
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   cffi
+pydantic==2.14.4
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+    #   fastapi
+    #   pydantic-settings
+    #   qdrant-client
+    #   typer
+pydantic-core==2.50.5
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   pydantic
+pydantic-settings==2.16.4
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+pygments==2.21.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   rich
+pyjwt==2.15.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+pymupdf==2.2
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+    #   pymupdf-layout
+    #   pymupdf4llm
+pymupdf-layout==2.2
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   pymupdf
+    #   pymupdf4llm
+pymupdf4llm==2.2
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   pymupdf
+    #   pymupdf-layout
+python-dotenv==1.2.4
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   pydantic-settings
+    #   uvicorn
+python-multipart==0.0.34
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+pyyaml==6.0.4
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+    #   huggingface-hub
+    #   kernels
+    #   pymupdf
+    #   transformers
+    #   uvicorn
+qdrant-client==1.20.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+redis==8.2.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+referencing==0.37.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   jsonschema
+    #   jsonschema-specifications
+regex==2026.12.10
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   transformers
+reportlab==5.1.3
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+rich==15.0.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   typer
+rpds-py==2026.9.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   jsonschema
+    #   referencing
+safetensors==0.8.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   transformers
+scikit-learn==1.10.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   sentence-transformers
+scipy==1.18.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   scikit-learn
+    #   sentence-transformers
+sentence-transformers==6.3.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements-reranker.txt
+setuptools==84.2.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   torch
+shellingham==1.5.4
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   typer
+soupsieve==4.1.5
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   beautifulsoup4
+sqlalchemy==2.1.10
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+    #   alembic
+starlette==1.10.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   fastapi
+sympy==1.14.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   torch
+tabulate==0.10.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   pymupdf
+threadpoolctl==3.8.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   scikit-learn
+tokenizers==0.23.3
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   sentence-transformers
+    #   transformers
+tomlkit==0.15.3
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   kernels
+torch==2.15.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   sentence-transformers
+tqdm==4.70.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   huggingface-hub
+    #   sentence-transformers
+    #   transformers
+transformers==5.27.1
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   sentence-transformers
+triton==3.9.0
+    # via torch
+truststore==0.10.5
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   httpcore2
+    #   httpx2
+typer==0.29.3
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   transformers
+typing-extensions==4.16.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   alembic
+    #   anyio
+    #   beautifulsoup4
+    #   fastapi
+    #   grpcio
+    #   httpx2
+    #   huggingface-hub
+    #   opentelemetry-api
+    #   pydantic
+    #   pydantic-core
+    #   pydantic-settings
+    #   referencing
+    #   sentence-transformers
+    #   sqlalchemy
+    #   starlette
+    #   torch
+    #   typing-inspection
+typing-inspection==0.4.5
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   fastapi
+    #   pydantic
+    #   pydantic-settings
+uharfbuzz==0.57.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+urllib3==2.8.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   qdrant-client
+uvicorn==0.56.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   -r backend/requirements.txt
+uvloop==0.24.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   uvicorn
+watchfiles==1.3.0
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   uvicorn
+websockets==17.4
+    # via
+    #   -c (versions installed and tested in the development venv)
+    #   uvicorn

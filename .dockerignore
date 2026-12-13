@@ -1,0 +1,17 @@
+# Never send secrets, local environments or collected data to the image builder.
+.env
+.env.*
+!.env.example
+.venv
+**/node_modules
+**/__pycache__
+**/.pytest_cache
+.git
+data
+backups
+vector_db
+tests
+docs
+docker/nginx/certs
+frontend/dist
+*.log
